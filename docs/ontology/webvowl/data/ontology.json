@@ -2,12 +2,12 @@
   "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
   "header" : {
     "languages" : [ "en", "undefined" ],
-    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://purl.obolibrary.org/obo", "http://www.w3.org/2000/01/rdf-schema", "https://nfdi.fiz-karlsruhe.de/ontology", "http://www.w3.org/2001/XMLSchema", "https://ebrahimnorouzi.github.io/pizza-bfo" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://purl.obolibrary.org/obo", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "https://nfdi.fiz-karlsruhe.de/ontology", "http://www.w3.org/2001/XMLSchema", "https://ebrahimnorouzi.github.io/pizza-bfo" ],
     "title" : {
       "en" : "Pizza BFO Ontology"
     },
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl",
-    "version" : "1.1.0",
+    "version" : "1.2.0",
     "description" : {
       "en" : "A pizza ontology aligned to BFO 2020 - the BFO that NFDIcore 3.0.5 builds on - and made from BFO and NFDIcore design patterns. It holds no individuals: its instance data is a separate knowledge graph built from ROBOT templates."
     },
@@ -24,7 +24,7 @@
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "1.1.0",
+        "value" : "1.2.0",
         "type" : "label"
       } ],
       "title" : [ {
@@ -40,283 +40,283 @@
     "id" : "6",
     "type" : "owl:Class"
   }, {
-    "id" : "58",
+    "id" : "61",
     "type" : "owl:Class"
   }, {
-    "id" : "63",
-    "type" : "owl:Class"
-  }, {
-    "id" : "59",
-    "type" : "owl:Class"
-  }, {
-    "id" : "68",
+    "id" : "66",
     "type" : "owl:Class"
   }, {
     "id" : "62",
     "type" : "owl:Class"
   }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "65",
+    "type" : "owl:Class"
+  }, {
     "id" : "16",
     "type" : "owl:Class"
   }, {
-    "id" : "73",
+    "id" : "76",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "23",
+    "id" : "18",
     "type" : "owl:Class"
   }, {
-    "id" : "54",
-    "type" : "owl:Class"
-  }, {
-    "id" : "71",
-    "type" : "owl:intersectionOf"
-  }, {
-    "id" : "21",
+    "id" : "56",
     "type" : "owl:Class"
   }, {
     "id" : "74",
-    "type" : "owl:Class"
-  }, {
-    "id" : "76",
-    "type" : "owl:Class"
-  }, {
-    "id" : "35",
-    "type" : "owl:Class"
-  }, {
-    "id" : "25",
-    "type" : "owl:Class"
-  }, {
-    "id" : "13",
-    "type" : "owl:Class"
-  }, {
-    "id" : "26",
-    "type" : "owl:Class"
-  }, {
-    "id" : "17",
-    "type" : "owl:Class"
-  }, {
-    "id" : "124",
-    "type" : "owl:Class"
-  }, {
-    "id" : "174",
-    "type" : "owl:Class"
-  }, {
-    "id" : "8",
-    "type" : "owl:Class"
-  }, {
-    "id" : "122",
-    "type" : "owl:Class"
-  }, {
-    "id" : "206",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "9",
+    "id" : "14",
     "type" : "owl:Class"
   }, {
-    "id" : "60",
+    "id" : "77",
     "type" : "owl:Class"
   }, {
-    "id" : "69",
+    "id" : "79",
+    "type" : "owl:Class"
+  }, {
+    "id" : "37",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
     "type" : "owl:Class"
   }, {
     "id" : "4",
     "type" : "owl:Class"
   }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
     "id" : "11",
     "type" : "owl:Class"
   }, {
-    "id" : "46",
+    "id" : "141",
     "type" : "owl:Class"
   }, {
-    "id" : "168",
+    "id" : "176",
     "type" : "owl:Class"
   }, {
-    "id" : "48",
-    "type" : "owl:Class"
-  }, {
-    "id" : "135",
-    "type" : "owl:Class"
-  }, {
-    "id" : "108",
-    "type" : "owl:Class"
-  }, {
-    "id" : "29",
-    "type" : "owl:Class"
-  }, {
-    "id" : "55",
-    "type" : "owl:Class"
-  }, {
-    "id" : "7",
-    "type" : "owl:Class"
-  }, {
-    "id" : "38",
-    "type" : "owl:Class"
-  }, {
-    "id" : "2",
-    "type" : "owl:Class"
-  }, {
-    "id" : "5",
-    "type" : "owl:Class"
-  }, {
-    "id" : "207",
-    "type" : "owl:Class"
-  }, {
-    "id" : "14",
-    "type" : "owl:Class"
-  }, {
-    "id" : "19",
-    "type" : "owl:Class"
-  }, {
-    "id" : "110",
-    "type" : "owl:Class"
-  }, {
-    "id" : "210",
-    "type" : "owl:Class"
-  }, {
-    "id" : "154",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "52",
-    "type" : "owl:Class"
-  }, {
-    "id" : "153",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "137",
-    "type" : "owl:Class"
-  }, {
-    "id" : "50",
-    "type" : "owl:Class"
-  }, {
-    "id" : "200",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "65",
-    "type" : "owl:Class"
-  }, {
-    "id" : "75",
-    "type" : "owl:Class"
-  }, {
-    "id" : "148",
-    "type" : "owl:Class"
-  }, {
-    "id" : "1",
-    "type" : "owl:Class"
-  }, {
-    "id" : "216",
-    "type" : "owl:Class"
-  }, {
-    "id" : "218",
-    "type" : "owl:Class"
-  }, {
-    "id" : "87",
-    "type" : "owl:Class"
-  }, {
-    "id" : "213",
-    "type" : "owl:Class"
-  }, {
-    "id" : "139",
-    "type" : "owl:Class"
-  }, {
-    "id" : "78",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "205",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "66",
-    "type" : "owl:Class"
-  }, {
-    "id" : "129",
-    "type" : "owl:Class"
-  }, {
-    "id" : "152",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "157",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "81",
+    "id" : "8",
     "type" : "owl:Class"
   }, {
     "id" : "156",
     "type" : "owl:unionOf"
   }, {
-    "id" : "133",
+    "id" : "139",
     "type" : "owl:Class"
   }, {
-    "id" : "146",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "145",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "116",
-    "type" : "owl:Class"
-  }, {
-    "id" : "37",
+    "id" : "207",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "70",
+    "id" : "9",
     "type" : "owl:Class"
   }, {
-    "id" : "115",
+    "id" : "63",
+    "type" : "owl:Class"
+  }, {
+    "id" : "35",
+    "type" : "owl:Class"
+  }, {
+    "id" : "72",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "48",
+    "type" : "owl:Class"
+  }, {
+    "id" : "50",
+    "type" : "owl:Class"
+  }, {
+    "id" : "170",
+    "type" : "owl:Class"
+  }, {
+    "id" : "120",
+    "type" : "owl:Class"
+  }, {
+    "id" : "132",
+    "type" : "owl:Class"
+  }, {
+    "id" : "52",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
     "type" : "owl:Class"
   }, {
     "id" : "40",
     "type" : "owl:Class"
   }, {
-    "id" : "89",
+    "id" : "33",
     "type" : "owl:Class"
   }, {
-    "id" : "105",
+    "id" : "2",
     "type" : "owl:Class"
   }, {
-    "id" : "91",
+    "id" : "208",
     "type" : "owl:Class"
   }, {
-    "id" : "93",
+    "id" : "5",
     "type" : "owl:Class"
   }, {
-    "id" : "44",
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "110",
+    "type" : "owl:Class"
+  }, {
+    "id" : "219",
+    "type" : "owl:Class"
+  }, {
+    "id" : "201",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "164",
+    "type" : "owl:Class"
+  }, {
+    "id" : "154",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "58",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "78",
+    "type" : "owl:Class"
+  }, {
+    "id" : "159",
+    "type" : "owl:Class"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "216",
+    "type" : "owl:Class"
+  }, {
+    "id" : "149",
+    "type" : "owl:Class"
+  }, {
+    "id" : "88",
+    "type" : "owl:Class"
+  }, {
+    "id" : "213",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "82",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "69",
+    "type" : "owl:Class"
+  }, {
+    "id" : "125",
+    "type" : "owl:Class"
+  }, {
+    "id" : "153",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "146",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "85",
+    "type" : "owl:Class"
+  }, {
+    "id" : "157",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "130",
+    "type" : "owl:Class"
+  }, {
+    "id" : "206",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "147",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "129",
+    "type" : "owl:Class"
+  }, {
+    "id" : "39",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "95",
+    "id" : "73",
     "type" : "owl:Class"
   }, {
-    "id" : "61",
+    "id" : "134",
     "type" : "owl:Class"
   }, {
-    "id" : "84",
+    "id" : "42",
+    "type" : "owl:Class"
+  }, {
+    "id" : "90",
+    "type" : "owl:Class"
+  }, {
+    "id" : "104",
+    "type" : "owl:Class"
+  }, {
+    "id" : "106",
+    "type" : "owl:Class"
+  }, {
+    "id" : "108",
+    "type" : "owl:Class"
+  }, {
+    "id" : "46",
+    "type" : "owl:intersectionOf"
+  }, {
+    "id" : "92",
     "type" : "owl:Class"
   }, {
     "id" : "64",
     "type" : "owl:Class"
   }, {
-    "id" : "128",
+    "id" : "95",
     "type" : "owl:Class"
   }, {
-    "id" : "31",
+    "id" : "67",
+    "type" : "owl:Class"
+  }, {
+    "id" : "124",
+    "type" : "owl:Class"
+  }, {
+    "id" : "54",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "118",
+    "id" : "136",
     "type" : "owl:Class"
   }, {
-    "id" : "83",
+    "id" : "97",
     "type" : "owl:Class"
   }, {
-    "id" : "42",
+    "id" : "44",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "57",
+    "id" : "80",
     "type" : "owl:Class"
   }, {
-    "id" : "131",
+    "id" : "127",
     "type" : "owl:Class"
   }, {
-    "id" : "126",
+    "id" : "122",
     "type" : "owl:Class"
   }, {
-    "id" : "72",
+    "id" : "75",
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
@@ -385,10 +385,10 @@
       "IRI-based" : "BFO_0000002",
       "en" : "continuant"
     },
-    "subClasses" : [ "60", "61", "62" ],
+    "subClasses" : [ "63", "64", "65" ],
     "attributes" : [ "external" ],
-    "id" : "58",
-    "superClasses" : [ "59" ]
+    "id" : "61",
+    "superClasses" : [ "62" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000003",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -440,10 +440,10 @@
       "IRI-based" : "BFO_0000003",
       "en" : "occurrent"
     },
-    "subClasses" : [ "64", "65", "66", "16" ],
+    "subClasses" : [ "67", "68", "69", "16" ],
     "attributes" : [ "external" ],
-    "id" : "63",
-    "superClasses" : [ "59" ]
+    "id" : "66",
+    "superClasses" : [ "62" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000001",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -458,11 +458,6 @@
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "your body mass index",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
         "value" : "Verdi’s Requiem",
         "type" : "label"
       }, {
@@ -473,19 +468,24 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "Julius Caesar",
+        "value" : "your body mass index",
         "type" : "label"
-      } ],
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
+      }, {
+        "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "entity",
+        "value" : "Julius Caesar",
         "type" : "label"
       } ],
       "IAO_0000116" : [ {
         "identifier" : "IAO_0000116",
         "language" : "en",
         "value" : "BFO 2 Reference: In all areas of empirical inquiry we encounter general terms of two sorts. First are general terms which refer to universals or types:animaltuberculosissurgical procedurediseaseSecond, are general terms used to refer to groups of entities which instantiate a given universal but do not correspond to the extension of any subuniversal of that universal because there is nothing intrinsic to the entities in question by virtue of which they – and only they – are counted as belonging to the given group. Examples are: animal purchased by the Emperortuberculosis diagnosed on a Wednesdaysurgical procedure performed on a patient from Stockholmperson identified as candidate for clinical trial #2056-555person who is signatory of Form 656-PPVpainting by Leonardo da VinciSuch terms, which represent what are called ‘specializations’ in [81",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "entity",
         "type" : "label"
       } ],
       "definition" : [ {
@@ -505,9 +505,9 @@
       "IRI-based" : "BFO_0000001",
       "en" : "entity"
     },
-    "subClasses" : [ "58", "63" ],
+    "subClasses" : [ "61", "66" ],
     "attributes" : [ "external" ],
-    "id" : "59"
+    "id" : "62"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000006",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -543,8 +543,8 @@
       "en" : "spatial region"
     },
     "attributes" : [ "external" ],
-    "id" : "68",
-    "superClasses" : [ "69" ]
+    "id" : "71",
+    "superClasses" : [ "72" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000004",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -559,17 +559,7 @@
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "a molecule",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "a leg",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the interior of your mouth",
+        "value" : "an organism",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -579,12 +569,27 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
+        "value" : "a leg",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
         "value" : "an orchestra.",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
+        "value" : "a molecule",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
         "value" : "a chair",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "the interior of your mouth",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -600,11 +605,6 @@
         "identifier" : "IAO_0000112",
         "language" : "en",
         "value" : "a heart",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "an organism",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -636,10 +636,10 @@
       "IRI-based" : "BFO_0000004",
       "en" : "independent continuant"
     },
-    "subClasses" : [ "69", "70", "71" ],
+    "subClasses" : [ "72", "73", "74" ],
     "attributes" : [ "external" ],
-    "id" : "62",
-    "superClasses" : [ "58" ]
+    "id" : "65",
+    "superClasses" : [ "61" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000008",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -674,10 +674,10 @@
       "IRI-based" : "BFO_0000008",
       "en" : "temporal region"
     },
-    "subClasses" : [ "72", "19" ],
+    "subClasses" : [ "75", "12" ],
     "attributes" : [ "external" ],
     "id" : "16",
-    "superClasses" : [ "63" ]
+    "superClasses" : [ "66" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -694,10 +694,10 @@
       "IRI-based" : "NFDI_0000229",
       "en" : "agent role"
     },
-    "subClasses" : [ "74", "75", "76" ],
-    "intersection" : [ "55" ],
-    "attributes" : [ "external", "intersection" ],
-    "id" : "73"
+    "subClasses" : [ "77", "78", "79", "80" ],
+    "intersection" : [ "26" ],
+    "attributes" : [ "intersection", "external" ],
+    "id" : "76"
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000106",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -715,8 +715,8 @@
       "en" : "city"
     },
     "attributes" : [ "external" ],
-    "id" : "23",
-    "superClasses" : [ "13" ]
+    "id" : "18",
+    "superClasses" : [ "4" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000228",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -734,8 +734,8 @@
       "en" : "service product role"
     },
     "attributes" : [ "external" ],
-    "id" : "54",
-    "superClasses" : [ "55" ]
+    "id" : "56",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -752,11 +752,11 @@
       "IRI-based" : "NFDI_0000102",
       "en" : "agent"
     },
-    "subClasses" : [ "81" ],
-    "intersection" : [ "62" ],
-    "attributes" : [ "external", "intersection" ],
-    "id" : "71",
-    "superClasses" : [ "62" ]
+    "subClasses" : [ "85" ],
+    "intersection" : [ "65" ],
+    "attributes" : [ "intersection", "external" ],
+    "id" : "74",
+    "superClasses" : [ "65" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000119",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -774,8 +774,8 @@
       "en" : "country"
     },
     "attributes" : [ "external" ],
-    "id" : "21",
-    "superClasses" : [ "13" ]
+    "id" : "14",
+    "superClasses" : [ "4" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000118",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -793,8 +793,8 @@
       "en" : "contributor role"
     },
     "attributes" : [ "external" ],
-    "id" : "74",
-    "superClasses" : [ "73" ]
+    "id" : "77",
+    "superClasses" : [ "76" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000114",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -812,8 +812,8 @@
       "en" : "contact point role"
     },
     "attributes" : [ "external" ],
-    "id" : "76",
-    "superClasses" : [ "73" ]
+    "id" : "79",
+    "superClasses" : [ "76" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/IAO_0000429",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -831,7 +831,7 @@
       "en" : "email address"
     },
     "attributes" : [ "external" ],
-    "id" : "35",
+    "id" : "37",
     "superClasses" : [ "7" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/IAO_0000303",
@@ -856,8 +856,8 @@
       "en" : "institutional identification"
     },
     "attributes" : [ "external" ],
-    "id" : "25",
-    "superClasses" : [ "26" ]
+    "id" : "20",
+    "superClasses" : [ "21" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000005",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -874,10 +874,10 @@
       "IRI-based" : "NFDI_0000005",
       "en" : "place"
     },
-    "subClasses" : [ "21", "23" ],
+    "subClasses" : [ "14", "18" ],
     "attributes" : [ "external" ],
-    "id" : "13",
-    "superClasses" : [ "14" ]
+    "id" : "4",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/IAO_0000300",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -911,9 +911,9 @@
       "IRI-based" : "IAO_0000300",
       "en" : "textual entity"
     },
-    "subClasses" : [ "25" ],
+    "subClasses" : [ "20" ],
     "attributes" : [ "external" ],
-    "id" : "26",
+    "id" : "21",
     "superClasses" : [ "7" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000203",
@@ -932,8 +932,8 @@
       "en" : "temporal instant"
     },
     "attributes" : [ "external" ],
-    "id" : "17",
-    "superClasses" : [ "19" ]
+    "id" : "11",
+    "superClasses" : [ "12" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000182",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -951,8 +951,8 @@
       "en" : "history"
     },
     "attributes" : [ "external" ],
-    "id" : "124",
-    "superClasses" : [ "66" ]
+    "id" : "141",
+    "superClasses" : [ "69" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001013",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -976,7 +976,7 @@
       "en" : "ROR identifier"
     },
     "attributes" : [ "external" ],
-    "id" : "174",
+    "id" : "176",
     "superClasses" : [ "8" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/IAO_0000578",
@@ -998,11 +998,6 @@
       "IAO_0000116" : [ {
         "identifier" : "IAO_0000116",
         "language" : "en",
-        "value" : "2014-05-05: In defining this term we take no position on what the CRID denotes. In particular do not assume it denotes a *record* in the CRID registry (since the registry might not have 'records').",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000116",
-        "language" : "en",
         "value" : "Note, IAO call 20101124: URIs are not always CRID, as not centrally registered. We acknowledge that CRID is a subset of a larger identifier class, but this subset fulfills our current needs. OBI PURLs are CRID as they are registered with OCLC. UPCs (Universal Product Codes from AC Nielsen)are not CRID as they are not centrally registered.",
         "type" : "label"
       }, {
@@ -1010,16 +1005,26 @@
         "language" : "en",
         "value" : "Alan, IAO call 20101124: potentially the CRID denotes the instance it was associated with during creation.",
         "type" : "label"
+      }, {
+        "identifier" : "IAO_0000116",
+        "language" : "en",
+        "value" : "2014-05-05: In defining this term we take no position on what the CRID denotes. In particular do not assume it denotes a *record* in the CRID registry (since the registry might not have 'records').",
+        "type" : "label"
       } ]
     },
     "label" : {
       "IRI-based" : "IAO_0000578",
       "en" : "centrally registered identifier"
     },
-    "subClasses" : [ "174" ],
+    "subClasses" : [ "176" ],
     "attributes" : [ "external" ],
     "id" : "8",
     "superClasses" : [ "6" ]
+  }, {
+    "instances" : 0,
+    "union" : [ "67", "69" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "156"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/IAO_0000444",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1037,8 +1042,8 @@
       "en" : "publishing process"
     },
     "attributes" : [ "external" ],
-    "id" : "122",
-    "superClasses" : [ "66" ]
+    "id" : "139",
+    "superClasses" : [ "69" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000193",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -1055,9 +1060,9 @@
       "IRI-based" : "NFDI_0000193",
       "en" : "publisher role"
     },
-    "intersection" : [ "73" ],
-    "attributes" : [ "external", "intersection" ],
-    "id" : "206"
+    "intersection" : [ "76" ],
+    "attributes" : [ "intersection", "external" ],
+    "id" : "207"
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001041",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -1074,7 +1079,7 @@
       "IRI-based" : "NFDI_0001041",
       "en" : "postal code"
     },
-    "subClasses" : [ "207" ],
+    "subClasses" : [ "208" ],
     "attributes" : [ "external" ],
     "id" : "9",
     "superClasses" : [ "6" ]
@@ -1092,22 +1097,7 @@
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "Reciprocal specifically dependent continuants: the function of this key to open this lock and the mutually dependent disposition of this lock: to be opened by this key",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the pink color of a medium rare piece of grilled filet mignon at its center",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "of one-sided specifically dependent continuants: the mass of this tomato",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the shape of this hole.",
+        "value" : "the smell of this portion of mozzarella",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -1117,7 +1107,17 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "the role of being a doctor",
+        "value" : "the shape of this hole.",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "the pink color of a medium rare piece of grilled filet mignon at its center",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "the mutual dependence of proton donors and acceptors in chemical reactions [79",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -1132,17 +1132,22 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
+        "value" : "of one-sided specifically dependent continuants: the mass of this tomato",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "Reciprocal specifically dependent continuants: the function of this key to open this lock and the mutually dependent disposition of this lock: to be opened by this key",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "the role of being a doctor",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
         "value" : "the function of this heart: to pump blood",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the smell of this portion of mozzarella",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the mutual dependence of proton donors and acceptors in chemical reactions [79",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -1179,10 +1184,29 @@
       "IRI-based" : "BFO_0000020",
       "en" : "specifically dependent continuant"
     },
-    "subClasses" : [ "139", "133" ],
+    "subClasses" : [ "27", "130" ],
     "attributes" : [ "external" ],
-    "id" : "60",
-    "superClasses" : [ "58" ]
+    "id" : "63",
+    "superClasses" : [ "61" ]
+  }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001006",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "A thick pizza base baked in a pan.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "PIZZABFO_0001006",
+      "en" : "deep pan base"
+    },
+    "attributes" : [ "external" ],
+    "id" : "35",
+    "superClasses" : [ "2" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000141",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1217,29 +1241,10 @@
       "IRI-based" : "BFO_0000141",
       "en" : "immaterial entity"
     },
-    "subClasses" : [ "168", "68", "14" ],
+    "subClasses" : [ "170", "71", "5" ],
     "attributes" : [ "external" ],
-    "id" : "69",
-    "superClasses" : [ "62" ]
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001006",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "A thick pizza base baked in a pan.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "PIZZABFO_0001006",
-      "en" : "deep pan base"
-    },
-    "attributes" : [ "external" ],
-    "id" : "4",
-    "superClasses" : [ "5" ]
+    "id" : "72",
+    "superClasses" : [ "65" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001005",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1257,8 +1262,8 @@
       "en" : "thin and crispy base"
     },
     "attributes" : [ "external" ],
-    "id" : "11",
-    "superClasses" : [ "5" ]
+    "id" : "1",
+    "superClasses" : [ "2" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001008",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1275,10 +1280,30 @@
       "IRI-based" : "PIZZABFO_0001008",
       "en" : "meat topping"
     },
-    "subClasses" : [ "87", "213" ],
+    "subClasses" : [ "88", "213" ],
     "attributes" : [ "external" ],
-    "id" : "46",
-    "superClasses" : [ "2" ]
+    "id" : "48",
+    "superClasses" : [ "33" ]
+  }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "A pizza topping made of cheese.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "PIZZABFO_0001007",
+      "en" : "cheese topping"
+    },
+    "subClasses" : [ "159", "216", "149" ],
+    "attributes" : [ "external" ],
+    "id" : "50",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000140",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1314,47 +1339,8 @@
       "en" : "continuant fiat boundary"
     },
     "attributes" : [ "external" ],
-    "id" : "168",
-    "superClasses" : [ "69" ]
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "A pizza topping made of cheese.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "PIZZABFO_0001007",
-      "en" : "cheese topping"
-    },
-    "subClasses" : [ "148", "216", "218" ],
-    "attributes" : [ "external" ],
-    "id" : "48",
-    "superClasses" : [ "2" ]
-  }, {
-    "iri" : "http://purl.obolibrary.org/obo/BFO_0000145",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "instances" : 0,
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "b is a relational quality =Def b is a quality & there exists c and d such that c and d are not identical & b specifically depends on c & b specifically depends on d",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "BFO_0000145",
-      "en" : "relational quality"
-    },
-    "attributes" : [ "external" ],
-    "id" : "135",
-    "superClasses" : [ "133" ]
+    "id" : "170",
+    "superClasses" : [ "72" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000024",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1389,10 +1375,28 @@
       "IRI-based" : "BFO_0000024",
       "en" : "fiat object part"
     },
-    "subClasses" : [ "5" ],
     "attributes" : [ "external" ],
-    "id" : "108",
-    "superClasses" : [ "70" ]
+    "id" : "120",
+    "superClasses" : [ "73" ]
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000145",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "b is a relational quality =Def b is a quality & there exists c and d such that c and d are not identical & b specifically depends on c & b specifically depends on d",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "BFO_0000145",
+      "en" : "relational quality"
+    },
+    "attributes" : [ "external" ],
+    "id" : "132",
+    "superClasses" : [ "130" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001009",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1409,10 +1413,10 @@
       "IRI-based" : "PIZZABFO_0001009",
       "en" : "vegetable topping"
     },
-    "subClasses" : [ "210", "52", "50" ],
+    "subClasses" : [ "219", "164", "58" ],
     "attributes" : [ "external" ],
-    "id" : "29",
-    "superClasses" : [ "2" ]
+    "id" : "52",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000023",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1427,6 +1431,11 @@
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
+        "value" : "the student role",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
         "value" : "the role of a building in serving as a military target",
         "type" : "label"
       }, {
@@ -1437,12 +1446,7 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "the role of subject in a clinical trial",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the role of a stone in marking a property boundary",
+        "value" : "John’s role of husband to Mary is dependent on Mary’s role of wife to John, and both are dependent on the object aggregate comprising John and Mary as member parts joined together through the relational quality of being married.",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -1452,12 +1456,12 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "John’s role of husband to Mary is dependent on Mary’s role of wife to John, and both are dependent on the object aggregate comprising John and Mary as member parts joined together through the relational quality of being married.",
+        "value" : "the role of a stone in marking a property boundary",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "the student role",
+        "value" : "the role of subject in a clinical trial",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -1501,10 +1505,10 @@
       "IRI-based" : "BFO_0000023",
       "en" : "role"
     },
-    "subClasses" : [ "54", "57" ],
+    "subClasses" : [ "56" ],
     "attributes" : [ "external" ],
-    "id" : "55",
-    "superClasses" : [ "139" ]
+    "id" : "26",
+    "superClasses" : [ "27" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/IAO_0000030",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1512,12 +1516,12 @@
     "annotations" : {
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
-        "language" : "undefined",
+        "language" : "en",
         "value" : "Examples of information content entites include journal articles, data, graphical layouts, and graphs.",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
-        "language" : "en",
+        "language" : "undefined",
         "value" : "Examples of information content entites include journal articles, data, graphical layouts, and graphs.",
         "type" : "label"
       } ],
@@ -1535,12 +1539,12 @@
       "IAO_0000116" : [ {
         "identifier" : "IAO_0000116",
         "language" : "en",
-        "value" : "2014-03-10: The use of \"thing\" is intended to be general enough to include universals and configurations (see https://groups.google.com/d/msg/information-ontology/GBxvYZCk1oc/-L6B5fSBBTQJ).",
+        "value" : "information_content_entity 'is_encoded_in' some digital_entity in obi before split (040907). information_content_entity 'is_encoded_in' some physical_document in obi before split (040907).\n\nPrevious. An information content entity is a non-realizable information entity that 'is encoded in' some digital or physical entity.",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000116",
         "language" : "en",
-        "value" : "information_content_entity 'is_encoded_in' some digital_entity in obi before split (040907). information_content_entity 'is_encoded_in' some physical_document in obi before split (040907).\n\nPrevious. An information content entity is a non-realizable information entity that 'is encoded in' some digital or physical entity.",
+        "value" : "2014-03-10: The use of \"thing\" is intended to be general enough to include universals and configurations (see https://groups.google.com/d/msg/information-ontology/GBxvYZCk1oc/-L6B5fSBBTQJ).",
         "type" : "label"
       } ]
     },
@@ -1549,10 +1553,10 @@
       "en" : "information content entity",
       "undefined" : "information content entity"
     },
-    "subClasses" : [ "6", "26", "35" ],
+    "subClasses" : [ "6", "21", "37" ],
     "attributes" : [ "external" ],
     "id" : "7",
-    "superClasses" : [ "61" ]
+    "superClasses" : [ "64" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1569,10 +1573,10 @@
       "IRI-based" : "PIZZABFO_0001000",
       "en" : "pizza"
     },
-    "subClasses" : [ "37", "40", "42", "44" ],
+    "subClasses" : [ "39", "42", "44", "46" ],
     "attributes" : [ "external" ],
-    "id" : "38",
-    "superClasses" : [ "84" ]
+    "id" : "40",
+    "superClasses" : [ "95" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1589,19 +1593,25 @@
       "IRI-based" : "PIZZABFO_0001002",
       "en" : "pizza topping"
     },
-    "subClasses" : [ "46", "48", "29", "31", "1" ],
+    "subClasses" : [ "48", "50", "52", "54", "24" ],
     "attributes" : [ "external" ],
-    "id" : "2",
-    "superClasses" : [ "70" ]
+    "id" : "33",
+    "superClasses" : [ "73" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "The baked dough of a pizza that its toppings rest on, a part of the pizza.",
+        "value" : "An object that is the baked dough of a pizza, on which its toppings rest, and that is part of the pizza.",
         "type" : "label"
       } ]
     },
@@ -1609,10 +1619,10 @@
       "IRI-based" : "PIZZABFO_0001001",
       "en" : "pizza base"
     },
-    "subClasses" : [ "4", "11" ],
+    "subClasses" : [ "35", "1" ],
     "attributes" : [ "external" ],
-    "id" : "5",
-    "superClasses" : [ "108" ]
+    "id" : "2",
+    "superClasses" : [ "95" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001042",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -1630,7 +1640,7 @@
       "en" : "zone improvement plan code"
     },
     "attributes" : [ "external" ],
-    "id" : "207",
+    "id" : "208",
     "superClasses" : [ "9" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000029",
@@ -1666,10 +1676,10 @@
       "IRI-based" : "BFO_0000029",
       "en" : "site"
     },
-    "subClasses" : [ "13" ],
+    "subClasses" : [ "4" ],
     "attributes" : [ "external" ],
-    "id" : "14",
-    "superClasses" : [ "69" ]
+    "id" : "5",
+    "superClasses" : [ "72" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000148",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1686,9 +1696,9 @@
       "IRI-based" : "BFO_0000148",
       "en" : "zero-dimensional temporal region"
     },
-    "subClasses" : [ "17" ],
+    "subClasses" : [ "11" ],
     "attributes" : [ "external" ],
-    "id" : "19",
+    "id" : "12",
     "superClasses" : [ "16" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000027",
@@ -1737,7 +1747,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "110",
-    "superClasses" : [ "70" ]
+    "superClasses" : [ "73" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001017",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1755,12 +1765,12 @@
       "en" : "mushroom topping"
     },
     "attributes" : [ "external" ],
-    "id" : "210",
-    "superClasses" : [ "29" ]
+    "id" : "219",
+    "superClasses" : [ "52" ]
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "154",
+    "id" : "201",
     "label" : {
       "undefined" : "Thing"
     }
@@ -1781,14 +1791,14 @@
       "en" : "tomato topping"
     },
     "attributes" : [ "external" ],
-    "id" : "52",
-    "superClasses" : [ "29" ]
+    "id" : "164",
+    "superClasses" : [ "52" ]
   }, {
-    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "153",
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "154",
     "label" : {
-      "IRI-based" : "Literal",
-      "undefined" : "Literal"
+      "undefined" : "Thing"
     }
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001019",
@@ -1807,8 +1817,8 @@
       "en" : "pineapple topping"
     },
     "attributes" : [ "external" ],
-    "id" : "137",
-    "superClasses" : [ "1" ]
+    "id" : "23",
+    "superClasses" : [ "24" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001018",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1826,15 +1836,8 @@
       "en" : "chili pepper topping"
     },
     "attributes" : [ "external" ],
-    "id" : "50",
-    "superClasses" : [ "29", "31" ]
-  }, {
-    "iri" : "http://www.w3.org/2002/07/owl#Thing",
-    "baseIri" : "http://owl2vowl.de",
-    "id" : "200",
-    "label" : {
-      "undefined" : "Thing"
-    }
+    "id" : "58",
+    "superClasses" : [ "52", "54" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000011",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1876,8 +1879,8 @@
       "en" : "spatiotemporal region"
     },
     "attributes" : [ "external" ],
-    "id" : "65",
-    "superClasses" : [ "63" ]
+    "id" : "68",
+    "superClasses" : [ "66" ]
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001058",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -1895,8 +1898,8 @@
       "en" : "co spokesperson role"
     },
     "attributes" : [ "external" ],
-    "id" : "75",
-    "superClasses" : [ "73" ]
+    "id" : "78",
+    "superClasses" : [ "76" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1914,8 +1917,8 @@
       "en" : "mozzarella topping"
     },
     "attributes" : [ "external" ],
-    "id" : "148",
-    "superClasses" : [ "48" ]
+    "id" : "159",
+    "superClasses" : [ "50" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001010",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1932,10 +1935,10 @@
       "IRI-based" : "PIZZABFO_0001010",
       "en" : "fruit topping"
     },
-    "subClasses" : [ "137" ],
+    "subClasses" : [ "23" ],
     "attributes" : [ "external" ],
-    "id" : "1",
-    "superClasses" : [ "2" ]
+    "id" : "24",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001013",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1954,7 +1957,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "216",
-    "superClasses" : [ "48" ]
+    "superClasses" : [ "50" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001012",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1972,8 +1975,8 @@
       "en" : "parmesan topping"
     },
     "attributes" : [ "external" ],
-    "id" : "218",
-    "superClasses" : [ "48" ]
+    "id" : "149",
+    "superClasses" : [ "50" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001015",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -1991,8 +1994,8 @@
       "en" : "spicy salami topping"
     },
     "attributes" : [ "external" ],
-    "id" : "87",
-    "superClasses" : [ "46", "31" ]
+    "id" : "88",
+    "superClasses" : [ "48", "54" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001014",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2011,7 +2014,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "213",
-    "superClasses" : [ "46" ]
+    "superClasses" : [ "48" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000017",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2026,16 +2029,6 @@
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "the disposition of your blood to coagulate",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the function of your reproductive organs",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
         "value" : "the disposition of this piece of metal to conduct electricity.",
         "type" : "label"
       }, {
@@ -2047,6 +2040,16 @@
         "identifier" : "IAO_0000112",
         "language" : "en",
         "value" : "the role of this boundary to delineate where Utah and Colorado meet",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "the function of your reproductive organs",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "the disposition of your blood to coagulate",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -2078,20 +2081,22 @@
       "IRI-based" : "BFO_0000017",
       "en" : "realizable entity"
     },
-    "subClasses" : [ "55", "129" ],
+    "subClasses" : [ "26", "125" ],
     "attributes" : [ "external" ],
-    "id" : "139",
-    "superClasses" : [ "60" ]
+    "id" : "27",
+    "superClasses" : [ "63" ]
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "29",
+    "label" : {
+      "undefined" : "Thing"
+    }
   }, {
     "instances" : 0,
-    "union" : [ "60", "66" ],
+    "union" : [ "63", "69" ],
     "attributes" : [ "anonymous", "union" ],
-    "id" : "78"
-  }, {
-    "instances" : 0,
-    "union" : [ "64", "66" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "205"
+    "id" : "82"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000015",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2106,17 +2111,7 @@
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "your process of aging.",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "a process of meiosis",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "the course of a disease",
+        "value" : "the flight of a bird",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -2126,12 +2121,22 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
+        "value" : "the course of a disease",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
         "value" : "the life of an organism",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "the flight of a bird",
+        "value" : "your process of aging.",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "a process of meiosis",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -2145,28 +2150,28 @@
         "value" : "p is a process = Def. p is an occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t. (axiom label in BFO2 Reference: [083-003])",
         "type" : "label"
       } ],
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "en",
-        "value" : "process",
-        "type" : "label"
-      } ],
       "IAO_0000116" : [ {
         "identifier" : "IAO_0000116",
         "language" : "en",
         "value" : "BFO 2 Reference: The realm of occurrents is less pervasively marked by the presence of natural units than is the case in the realm of independent continuants. Thus there is here no counterpart of ‘object’. In BFO 1.0 ‘process’ served as such a counterpart. In BFO 2.0 ‘process’ is, rather, the occurrent counterpart of ‘material entity’. Those natural – as contrasted with engineered, which here means: deliberately executed – units which do exist in the realm of occurrents are typically either parasitic on the existence of natural units on the continuant side, or they are fiat in nature. Thus we can count lives; we can count football games; we can count chemical reactions performed in experiments or in chemical manufacturing. We cannot count the processes taking place, for instance, in an episode of insect mating behavior.Even where natural units are identifiable, for example cycles in a cyclical process such as the beating of a heart or an organism’s sleep/wake cycle, the processes in question form a sequence with no discontinuities (temporal gaps) of the sort that we find for instance where billiard balls or zebrafish or planets are separated by clear spatial gaps. Lives of organisms are process units, but they too unfold in a continuous series from other, prior processes such as fertilization, and they unfold in turn in continuous series of post-life processes such as post-mortem decay. Clear examples of boundaries of processes are almost always of the fiat sort (midnight, a time of death as declared in an operating theater or on a death certificate, the initiation of a state of war)",
         "type" : "label"
       } ],
-      "altLabel" : [ {
-        "identifier" : "altLabel",
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
         "language" : "en",
-        "value" : "event",
+        "value" : "process",
         "type" : "label"
       } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "(Elucidation) p is a process means p is an occurrent that has some temporal proper part and for some time t, p has some material entity as participant",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "en",
+        "value" : "event",
         "type" : "label"
       } ],
       "example" : [ {
@@ -2180,10 +2185,10 @@
       "IRI-based" : "BFO_0000015",
       "en" : "process"
     },
-    "subClasses" : [ "122", "124", "126" ],
+    "subClasses" : [ "139", "141", "122" ],
     "attributes" : [ "external" ],
-    "id" : "66",
-    "superClasses" : [ "63" ]
+    "id" : "69",
+    "superClasses" : [ "66" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000016",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2201,16 +2206,16 @@
         "value" : "disposition",
         "type" : "label"
       } ],
-      "altLabel" : [ {
-        "identifier" : "altLabel",
-        "language" : "en",
-        "value" : "internally-grounded realizable entity",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "(Elucidation) A disposition b is a realizable entity such that if b ceases to exist then its bearer is physically changed & b's realization occurs when and because this bearer is in some special physical circumstances & this realization occurs in virtue of the bearer's physical make-up",
+        "type" : "label"
+      } ],
+      "altLabel" : [ {
+        "identifier" : "altLabel",
+        "language" : "en",
+        "value" : "internally-grounded realizable entity",
         "type" : "label"
       } ],
       "example" : [ {
@@ -2224,22 +2229,22 @@
       "IRI-based" : "BFO_0000016",
       "en" : "disposition"
     },
-    "subClasses" : [ "128" ],
+    "subClasses" : [ "124" ],
     "attributes" : [ "external" ],
-    "id" : "129",
-    "superClasses" : [ "139" ]
+    "id" : "125",
+    "superClasses" : [ "27" ]
   }, {
-    "iri" : "http://www.w3.org/2002/07/owl#Thing",
-    "baseIri" : "http://owl2vowl.de",
-    "id" : "152",
+    "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
+    "id" : "153",
     "label" : {
-      "undefined" : "Thing"
+      "IRI-based" : "Literal",
+      "undefined" : "Literal"
     }
   }, {
     "instances" : 0,
-    "union" : [ "70", "14" ],
+    "union" : [ "73", "5" ],
     "attributes" : [ "anonymous", "union" ],
-    "id" : "157"
+    "id" : "146"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/OBI_0000245",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2268,15 +2273,15 @@
       "IRI-based" : "OBI_0000245",
       "en" : "organization"
     },
-    "subClasses" : [ "131" ],
+    "subClasses" : [ "127" ],
     "attributes" : [ "external" ],
-    "id" : "81",
-    "superClasses" : [ "71" ]
+    "id" : "85",
+    "superClasses" : [ "74" ]
   }, {
     "instances" : 0,
-    "union" : [ "64", "66" ],
+    "union" : [ "73", "5" ],
     "attributes" : [ "anonymous", "union" ],
-    "id" : "156"
+    "id" : "157"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000019",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2311,20 +2316,20 @@
       "IRI-based" : "BFO_0000019",
       "en" : "quality"
     },
-    "subClasses" : [ "116", "135" ],
+    "subClasses" : [ "129", "132" ],
     "attributes" : [ "external" ],
-    "id" : "133",
-    "superClasses" : [ "60" ]
+    "id" : "130",
+    "superClasses" : [ "63" ]
   }, {
     "instances" : 0,
-    "union" : [ "64", "66" ],
+    "union" : [ "67", "69" ],
     "attributes" : [ "anonymous", "union" ],
-    "id" : "146"
+    "id" : "206"
   }, {
     "instances" : 0,
-    "union" : [ "70", "14" ],
+    "union" : [ "67", "69" ],
     "attributes" : [ "anonymous", "union" ],
-    "id" : "145"
+    "id" : "147"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001028",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2341,10 +2346,10 @@
       "IRI-based" : "PIZZABFO_0001028",
       "en" : "spiciness"
     },
-    "subClasses" : [ "115", "118" ],
+    "subClasses" : [ "134", "136" ],
     "attributes" : [ "external" ],
-    "id" : "116",
-    "superClasses" : [ "133" ]
+    "id" : "129",
+    "superClasses" : [ "130" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001027",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2361,11 +2366,11 @@
       "IRI-based" : "PIZZABFO_0001027",
       "en" : "meaty pizza"
     },
-    "subClasses" : [ "89", "95" ],
-    "intersection" : [ "38" ],
-    "attributes" : [ "external", "intersection" ],
-    "id" : "37",
-    "superClasses" : [ "38" ]
+    "subClasses" : [ "90", "92" ],
+    "intersection" : [ "40" ],
+    "attributes" : [ "intersection", "external" ],
+    "id" : "39",
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000040",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2400,10 +2405,10 @@
       "IRI-based" : "BFO_0000040",
       "en" : "material entity"
     },
-    "subClasses" : [ "84", "108", "110", "2" ],
+    "subClasses" : [ "95", "120", "110", "33" ],
     "attributes" : [ "external" ],
-    "id" : "70",
-    "superClasses" : [ "62" ]
+    "id" : "73",
+    "superClasses" : [ "65" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001029",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2421,8 +2426,8 @@
       "en" : "mild spiciness"
     },
     "attributes" : [ "external" ],
-    "id" : "115",
-    "superClasses" : [ "116" ]
+    "id" : "134",
+    "superClasses" : [ "129" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2439,19 +2444,25 @@
       "IRI-based" : "PIZZABFO_0001020",
       "en" : "named pizza"
     },
-    "subClasses" : [ "89", "105", "91", "93", "95" ],
+    "subClasses" : [ "90", "104", "106", "108", "92" ],
     "attributes" : [ "external" ],
-    "id" : "40",
-    "superClasses" : [ "38" ]
+    "id" : "42",
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato, spicy salami.",
+        "value" : "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.",
         "type" : "label"
       } ]
     },
@@ -2460,17 +2471,23 @@
       "en" : "diavola"
     },
     "attributes" : [ "external" ],
-    "id" : "89",
-    "superClasses" : [ "37", "40", "42", "44" ]
+    "id" : "90",
+    "superClasses" : [ "39", "42", "44", "46" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato.",
+        "value" : "A named pizza that has a mozzarella topping and a tomato topping.",
         "type" : "label"
       } ]
     },
@@ -2479,17 +2496,23 @@
       "en" : "margherita"
     },
     "attributes" : [ "external" ],
-    "id" : "105",
-    "superClasses" : [ "40", "44" ]
+    "id" : "104",
+    "superClasses" : [ "42", "46" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato, mushroom.",
+        "value" : "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.",
         "type" : "label"
       } ]
     },
@@ -2498,17 +2521,23 @@
       "en" : "funghi"
     },
     "attributes" : [ "external" ],
-    "id" : "91",
-    "superClasses" : [ "40", "44" ]
+    "id" : "106",
+    "superClasses" : [ "42", "46" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, parmesan, gorgonzola, tomato.",
+        "value" : "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping and a tomato topping.",
         "type" : "label"
       } ]
     },
@@ -2517,8 +2546,8 @@
       "en" : "quattro formaggi"
     },
     "attributes" : [ "external" ],
-    "id" : "93",
-    "superClasses" : [ "40", "44" ]
+    "id" : "108",
+    "superClasses" : [ "42", "46" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001026",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2535,20 +2564,26 @@
       "IRI-based" : "PIZZABFO_0001026",
       "en" : "cheesy pizza"
     },
-    "subClasses" : [ "89", "105", "91", "93", "95" ],
-    "intersection" : [ "38" ],
-    "attributes" : [ "external", "intersection" ],
-    "id" : "44",
-    "superClasses" : [ "38" ]
+    "subClasses" : [ "90", "104", "106", "108", "92" ],
+    "intersection" : [ "40" ],
+    "attributes" : [ "intersection", "external" ],
+    "id" : "46",
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A named pizza topped with mozzarella, tomato, ham, pineapple.",
+        "value" : "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.",
         "type" : "label"
       } ]
     },
@@ -2557,8 +2592,8 @@
       "en" : "hawaiian"
     },
     "attributes" : [ "external" ],
-    "id" : "95",
-    "superClasses" : [ "37", "40", "44" ]
+    "id" : "92",
+    "superClasses" : [ "39", "42", "46" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000031",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2573,7 +2608,7 @@
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "The entries in your database are patterns instantiated as quality instances in your hard drive. The database itself is an aggregate of such patterns. When you create the database you create a particular instance of the generically dependent continuant type database. Each entry in the database is an instance of the generically dependent continuant type IAO: information content entity.",
+        "value" : "the sequence of this protein molecule; the sequence that is a copy thereof in that protein molecule.",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -2583,7 +2618,7 @@
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "the sequence of this protein molecule; the sequence that is a copy thereof in that protein molecule.",
+        "value" : "The entries in your database are patterns instantiated as quality instances in your hard drive. The database itself is an aggregate of such patterns. When you create the database you create a particular instance of the generically dependent continuant type database. Each entry in the database is an instance of the generically dependent continuant type IAO: information content entity.",
         "type" : "label"
       } ],
       "IAO_0000115" : [ {
@@ -2623,8 +2658,8 @@
     },
     "subClasses" : [ "7" ],
     "attributes" : [ "external" ],
-    "id" : "61",
-    "superClasses" : [ "58" ]
+    "id" : "64",
+    "superClasses" : [ "61" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000030",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2665,10 +2700,10 @@
       "IRI-based" : "BFO_0000030",
       "en" : "object"
     },
-    "subClasses" : [ "38", "83" ],
+    "subClasses" : [ "40", "97", "2" ],
     "attributes" : [ "external" ],
-    "id" : "84",
-    "superClasses" : [ "70" ]
+    "id" : "95",
+    "superClasses" : [ "73" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000035",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2704,8 +2739,8 @@
       "en" : "process boundary"
     },
     "attributes" : [ "external" ],
-    "id" : "64",
-    "superClasses" : [ "63" ]
+    "id" : "67",
+    "superClasses" : [ "66" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000034",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2723,8 +2758,8 @@
       "en" : "function"
     },
     "attributes" : [ "external" ],
-    "id" : "128",
-    "superClasses" : [ "129" ]
+    "id" : "124",
+    "superClasses" : [ "125" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001031",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2741,11 +2776,11 @@
       "IRI-based" : "PIZZABFO_0001031",
       "en" : "spicy topping"
     },
-    "subClasses" : [ "50", "87" ],
-    "intersection" : [ "2" ],
-    "attributes" : [ "external", "intersection" ],
-    "id" : "31",
-    "superClasses" : [ "2" ]
+    "subClasses" : [ "58", "88" ],
+    "intersection" : [ "33" ],
+    "attributes" : [ "intersection", "external" ],
+    "id" : "54",
+    "superClasses" : [ "33" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001030",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2763,8 +2798,8 @@
       "en" : "hot spiciness"
     },
     "attributes" : [ "external" ],
-    "id" : "118",
-    "superClasses" : [ "116" ]
+    "id" : "136",
+    "superClasses" : [ "129" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2782,8 +2817,8 @@
       "en" : "pizza oven"
     },
     "attributes" : [ "external" ],
-    "id" : "83",
-    "superClasses" : [ "84" ]
+    "id" : "97",
+    "superClasses" : [ "95" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001032",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2800,20 +2835,26 @@
       "IRI-based" : "PIZZABFO_0001032",
       "en" : "spicy pizza"
     },
-    "subClasses" : [ "89" ],
-    "intersection" : [ "38" ],
-    "attributes" : [ "external", "intersection" ],
-    "id" : "42",
-    "superClasses" : [ "38" ]
+    "subClasses" : [ "90" ],
+    "intersection" : [ "40" ],
+    "attributes" : [ "intersection", "external" ],
+    "id" : "44",
+    "superClasses" : [ "40" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "The role of an agent who bakes pizzas, realized in pizza baking.",
+        "value" : "An agent role that is realized in pizza baking.",
         "type" : "label"
       } ]
     },
@@ -2822,8 +2863,8 @@
       "en" : "pizza baker role"
     },
     "attributes" : [ "external" ],
-    "id" : "57",
-    "superClasses" : [ "55" ]
+    "id" : "80",
+    "superClasses" : [ "76" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001034",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
@@ -2841,17 +2882,23 @@
       "en" : "pizzeria"
     },
     "attributes" : [ "external" ],
-    "id" : "131",
-    "superClasses" : [ "81" ]
+    "id" : "127",
+    "superClasses" : [ "85" ]
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
     "instances" : 0,
     "annotations" : {
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "OntoBoard assistant (anthropic claude-opus-5-5)",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "A process in which a pizza is baked in a pizza oven by an agent in the pizza baker role.",
+        "value" : "A process in which an agent in the pizza baker role bakes dough and toppings in a pizza oven, and which has a pizza as its output.",
         "type" : "label"
       } ]
     },
@@ -2860,8 +2907,8 @@
       "en" : "pizza baking"
     },
     "attributes" : [ "external" ],
-    "id" : "126",
-    "superClasses" : [ "66" ]
+    "id" : "122",
+    "superClasses" : [ "69" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000038",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2897,7 +2944,7 @@
       "en" : "one-dimensional temporal region"
     },
     "attributes" : [ "external" ],
-    "id" : "72",
+    "id" : "75",
     "superClasses" : [ "16" ]
   } ],
   "property" : [ {
@@ -2910,37 +2957,31 @@
     "id" : "10",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "12",
+    "id" : "13",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "15",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "18",
+    "id" : "17",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "20",
+    "id" : "19",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "22",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "24",
+    "id" : "25",
     "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "27",
-    "type" : "owl:objectProperty"
   }, {
     "id" : "28",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
-    "id" : "30",
-    "type" : "rdfs:SubClassOf"
+    "id" : "31",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "32",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "33",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "34",
@@ -2949,7 +2990,7 @@
     "id" : "36",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "39",
+    "id" : "38",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "41",
@@ -2973,37 +3014,43 @@
     "id" : "53",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "56",
+    "id" : "55",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "67",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "77",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "79",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "80",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "82",
+    "id" : "57",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "85",
+    "id" : "59",
     "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "70",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "30",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "86",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "88",
+    "id" : "87",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "90",
+    "id" : "89",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "92",
+    "id" : "91",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "93",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "94",
@@ -3012,17 +3059,14 @@
     "id" : "96",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "97",
-    "type" : "rdfs:SubClassOf"
-  }, {
     "id" : "98",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "99",
     "type" : "owl:objectProperty"
   }, {
     "id" : "100",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "101",
     "type" : "rdfs:SubClassOf"
@@ -3033,10 +3077,7 @@
     "id" : "103",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "104",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "106",
+    "id" : "105",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "107",
@@ -3057,13 +3098,19 @@
     "id" : "114",
     "type" : "rdfs:SubClassOf"
   }, {
+    "id" : "115",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "116",
+    "type" : "rdfs:SubClassOf"
+  }, {
     "id" : "117",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "119",
+    "id" : "118",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "120",
+    "id" : "119",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "121",
@@ -3072,22 +3119,22 @@
     "id" : "123",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "125",
+    "id" : "126",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "127",
+    "id" : "128",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "130",
+    "id" : "131",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "132",
+    "id" : "133",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "134",
+    "id" : "135",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "136",
+    "id" : "137",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "138",
@@ -3096,34 +3143,31 @@
     "id" : "140",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "141",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "142",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "144",
+    "id" : "143",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "147",
+    "id" : "145",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "148",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "150",
+    "id" : "151",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "151",
+    "id" : "152",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "143",
+    "id" : "144",
     "type" : "owl:objectProperty"
   }, {
     "id" : "155",
     "type" : "owl:objectProperty"
   }, {
     "id" : "158",
-    "type" : "owl:someValuesFrom"
-  }, {
-    "id" : "159",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "160",
@@ -3138,38 +3182,35 @@
     "id" : "163",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "164",
-    "type" : "owl:disjointWith"
-  }, {
     "id" : "165",
-    "type" : "owl:allValuesFrom"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "166",
-    "type" : "owl:allValuesFrom"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "167",
     "type" : "owl:allValuesFrom"
   }, {
-    "id" : "171",
-    "type" : "owl:objectProperty"
+    "id" : "168",
+    "type" : "owl:allValuesFrom"
   }, {
-    "id" : "149",
-    "type" : "owl:objectProperty"
+    "id" : "169",
+    "type" : "owl:allValuesFrom"
   }, {
     "id" : "173",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "172",
+    "id" : "150",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "174",
     "type" : "owl:objectProperty"
   }, {
     "id" : "175",
-    "type" : "owl:allValuesFrom"
-  }, {
-    "id" : "176",
-    "type" : "owl:disjointWith"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "177",
-    "type" : "owl:disjointWith"
+    "type" : "owl:allValuesFrom"
   }, {
     "id" : "178",
     "type" : "owl:disjointWith"
@@ -3193,19 +3234,19 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "185",
-    "type" : "owl:someValuesFrom"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "186",
-    "type" : "owl:someValuesFrom"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "187",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "188",
-    "type" : "owl:objectProperty"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "189",
-    "type" : "owl:someValuesFrom"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "190",
     "type" : "owl:someValuesFrom"
@@ -3217,10 +3258,10 @@
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "193",
-    "type" : "owl:disjointWith"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "194",
-    "type" : "owl:someValuesFrom"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "195",
     "type" : "owl:someValuesFrom"
@@ -3228,31 +3269,34 @@
     "id" : "196",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "199",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "197",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "200",
     "type" : "owl:objectProperty"
   }, {
     "id" : "198",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "202",
-    "type" : "owl:someValuesFrom"
-  }, {
-    "id" : "201",
+    "id" : "199",
     "type" : "owl:objectProperty"
   }, {
     "id" : "203",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "204",
+    "id" : "202",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "208",
+    "id" : "204",
     "type" : "owl:someValuesFrom"
   }, {
+    "id" : "205",
+    "type" : "owl:objectProperty"
+  }, {
     "id" : "209",
+    "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "210",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "211",
@@ -3270,7 +3314,7 @@
     "id" : "217",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "219",
+    "id" : "218",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "220",
@@ -3291,10 +3335,10 @@
     "id" : "225",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "169",
+    "id" : "171",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "170",
+    "id" : "172",
     "type" : "owl:objectProperty"
   }, {
     "id" : "226",
@@ -3340,7 +3384,7 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "240",
-    "type" : "owl:disjointWith"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "241",
     "type" : "owl:allValuesFrom"
@@ -3352,10 +3396,10 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "244",
-    "type" : "owl:allValuesFrom"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "245",
-    "type" : "owl:disjointWith"
+    "type" : "owl:allValuesFrom"
   }, {
     "id" : "246",
     "type" : "owl:disjointWith"
@@ -3364,13 +3408,13 @@
     "type" : "owl:disjointWith"
   }, {
     "id" : "248",
-    "type" : "owl:allValuesFrom"
-  }, {
-    "id" : "249",
     "type" : "owl:disjointWith"
   }, {
+    "id" : "249",
+    "type" : "owl:allValuesFrom"
+  }, {
     "id" : "250",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:disjointWith"
   }, {
     "id" : "251",
     "type" : "rdfs:SubClassOf"
@@ -3413,6 +3457,9 @@
   }, {
     "id" : "264",
     "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "265",
+    "type" : "rdfs:SubClassOf"
   } ],
   "propertyAttribute" : [ {
     "range" : "2",
@@ -3425,19 +3472,19 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "3"
   }, {
-    "range" : "5",
+    "range" : "12",
     "domain" : "11",
     "attributes" : [ "object", "anonymous" ],
     "id" : "10"
   }, {
-    "range" : "14",
-    "domain" : "13",
+    "range" : "4",
+    "domain" : "14",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "12"
+    "id" : "13"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000222",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "17",
+    "range" : "11",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -3454,29 +3501,40 @@
     "attributes" : [ "object", "functional", "external" ],
     "id" : "15"
   }, {
-    "range" : "19",
-    "domain" : "17",
+    "range" : "4",
+    "domain" : "18",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "18"
+    "id" : "17"
   }, {
-    "range" : "13",
-    "domain" : "21",
+    "range" : "21",
+    "domain" : "20",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "20"
+    "id" : "19"
   }, {
-    "range" : "13",
+    "range" : "24",
     "domain" : "23",
     "attributes" : [ "object", "anonymous" ],
     "id" : "22"
   }, {
-    "range" : "26",
-    "domain" : "25",
+    "range" : "27",
+    "domain" : "26",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "24"
+    "id" : "25"
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
+    "baseIri" : "http://www.w3.org/2002/07/owl",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "topObjectProperty"
+    },
+    "domain" : "29",
+    "subproperty" : [ "30" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "28"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000224",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "17",
+    "range" : "11",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -3491,86 +3549,86 @@
     },
     "domain" : "16",
     "attributes" : [ "object", "functional", "external" ],
-    "id" : "27"
+    "id" : "31"
   }, {
-    "range" : "2",
-    "domain" : "29",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "28"
-  }, {
-    "range" : "2",
-    "domain" : "31",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "30"
-  }, {
-    "range" : "7",
-    "domain" : "6",
+    "range" : "33",
+    "domain" : "24",
     "attributes" : [ "object", "anonymous" ],
     "id" : "32"
   }, {
-    "range" : "7",
-    "domain" : "26",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "33"
-  }, {
-    "range" : "7",
+    "range" : "2",
     "domain" : "35",
     "attributes" : [ "object", "anonymous" ],
     "id" : "34"
   }, {
-    "range" : "38",
+    "range" : "7",
     "domain" : "37",
     "attributes" : [ "object", "anonymous" ],
     "id" : "36"
   }, {
-    "range" : "38",
-    "domain" : "40",
+    "range" : "40",
+    "domain" : "39",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "39"
+    "id" : "38"
   }, {
-    "range" : "38",
+    "range" : "40",
     "domain" : "42",
     "attributes" : [ "object", "anonymous" ],
     "id" : "41"
   }, {
-    "range" : "38",
+    "range" : "40",
     "domain" : "44",
     "attributes" : [ "object", "anonymous" ],
     "id" : "43"
   }, {
-    "range" : "2",
+    "range" : "40",
     "domain" : "46",
     "attributes" : [ "object", "anonymous" ],
     "id" : "45"
   }, {
-    "range" : "2",
+    "range" : "33",
     "domain" : "48",
     "attributes" : [ "object", "anonymous" ],
     "id" : "47"
   }, {
-    "range" : "29",
+    "range" : "33",
     "domain" : "50",
     "attributes" : [ "object", "anonymous" ],
     "id" : "49"
   }, {
-    "range" : "29",
+    "range" : "33",
     "domain" : "52",
     "attributes" : [ "object", "anonymous" ],
     "id" : "51"
   }, {
-    "range" : "55",
+    "range" : "33",
     "domain" : "54",
     "attributes" : [ "object", "anonymous" ],
     "id" : "53"
   }, {
-    "range" : "55",
-    "domain" : "57",
+    "range" : "26",
+    "domain" : "56",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "56"
+    "id" : "55"
+  }, {
+    "range" : "52",
+    "domain" : "58",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "57"
+  }, {
+    "range" : "7",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "59"
+  }, {
+    "range" : "7",
+    "domain" : "21",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "60"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000121",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "63",
+    "range" : "66",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -3583,13 +3641,13 @@
       "IRI-based" : "BFO_0000121",
       "en" : "has temporal part"
     },
-    "domain" : "63",
-    "attributes" : [ "object", "external", "transitive" ],
-    "id" : "67"
+    "domain" : "66",
+    "attributes" : [ "object", "transitive", "external" ],
+    "id" : "70"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/RO_0000059",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "61",
+    "range" : "64",
     "annotations" : {
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
@@ -3613,23 +3671,64 @@
       "IRI-based" : "RO_0000059",
       "en" : "concretizes"
     },
-    "domain" : "78",
+    "domain" : "82",
     "attributes" : [ "object", "external" ],
-    "id" : "77"
+    "id" : "81"
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/RO_0000057",
+    "iri" : "http://purl.obolibrary.org/obo/RO_0001025",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "58",
+    "range" : "65",
     "annotations" : {
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
         "language" : "en",
-        "value" : "this blood coagulation has participant this blood clot",
+        "value" : "this rat is located in this cage",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
         "language" : "en",
+        "value" : "my brain is located in my head",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "a relation between two independent continuants, the target and the location, in which the target is entirely within the location",
+        "type" : "label"
+      } ],
+      "IAO_0000116" : [ {
+        "identifier" : "IAO_0000116",
+        "language" : "en",
+        "value" : "Most location relations will only hold at certain times, but this is difficult to specify in OWL. See http://purl.obolibrary.org/obo/ro/docs/temporal-semantics/",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000116",
+        "language" : "en",
+        "value" : "Location as a relation between instances: The primitive instance-level relation c located_in r at t reflects the fact that each continuant is at any given time associated with exactly one spatial region, namely its exact location. Following we can use this relation to define a further instance-level location relation - not between a continuant and the region which it exactly occupies, but rather between one continuant and another. c is located in c1, in this sense, whenever the spatial region occupied by c is part_of the spatial region occupied by c1.    Note that this relation comprehends both the relation of exact location between one continuant and another which obtains when r and r1 are identical (for example, when a portion of fluid exactly fills a cavity), as well as those sorts of inexact location relations which obtain, for example, between brain and head or between ovum and uterus",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RO_0001025",
+      "en" : "located in"
+    },
+    "domain" : "65",
+    "attributes" : [ "object", "transitive", "external" ],
+    "id" : "83"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/RO_0000057",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "range" : "61",
+    "annotations" : {
+      "IAO_0000112" : [ {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
         "value" : "this process has participant this input material (or this output material)",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "this blood coagulation has participant this blood clot",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000112",
@@ -3654,100 +3753,56 @@
       "IRI-based" : "RO_0000057",
       "en" : "has participant"
     },
-    "domain" : "63",
+    "superproperty" : [ "28" ],
+    "domain" : "66",
+    "subproperty" : [ "84" ],
     "attributes" : [ "object", "external" ],
-    "id" : "79"
+    "id" : "30"
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/RO_0001025",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "62",
-    "annotations" : {
-      "IAO_0000112" : [ {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "my brain is located in my head",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "this rat is located in this cage",
-        "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "a relation between two independent continuants, the target and the location, in which the target is entirely within the location",
-        "type" : "label"
-      } ],
-      "IAO_0000116" : [ {
-        "identifier" : "IAO_0000116",
-        "language" : "en",
-        "value" : "Location as a relation between instances: The primitive instance-level relation c located_in r at t reflects the fact that each continuant is at any given time associated with exactly one spatial region, namely its exact location. Following we can use this relation to define a further instance-level location relation - not between a continuant and the region which it exactly occupies, but rather between one continuant and another. c is located in c1, in this sense, whenever the spatial region occupied by c is part_of the spatial region occupied by c1.    Note that this relation comprehends both the relation of exact location between one continuant and another which obtains when r and r1 are identical (for example, when a portion of fluid exactly fills a cavity), as well as those sorts of inexact location relations which obtain, for example, between brain and head or between ovum and uterus",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000116",
-        "language" : "en",
-        "value" : "Most location relations will only hold at certain times, but this is difficult to specify in OWL. See http://purl.obolibrary.org/obo/ro/docs/temporal-semantics/",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "RO_0001025",
-      "en" : "located in"
-    },
-    "domain" : "62",
-    "attributes" : [ "object", "external", "transitive" ],
-    "id" : "80"
-  }, {
-    "range" : "84",
-    "domain" : "83",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "82"
-  }, {
-    "range" : "31",
-    "domain" : "50",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "85"
-  }, {
-    "range" : "31",
-    "domain" : "87",
+    "range" : "54",
+    "domain" : "58",
     "attributes" : [ "object", "anonymous" ],
     "id" : "86"
   }, {
-    "range" : "42",
-    "domain" : "89",
+    "range" : "54",
+    "domain" : "88",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "88"
+    "id" : "87"
   }, {
     "range" : "44",
-    "domain" : "91",
+    "domain" : "90",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "90"
+    "id" : "89"
   }, {
-    "range" : "44",
-    "domain" : "93",
+    "range" : "46",
+    "domain" : "92",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "92"
+    "id" : "91"
   }, {
-    "range" : "44",
-    "domain" : "95",
+    "range" : "64",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "93"
+  }, {
+    "range" : "95",
+    "domain" : "40",
     "attributes" : [ "object", "anonymous" ],
     "id" : "94"
   }, {
-    "range" : "61",
-    "domain" : "7",
+    "range" : "95",
+    "domain" : "97",
     "attributes" : [ "object", "anonymous" ],
     "id" : "96"
   }, {
-    "range" : "84",
-    "domain" : "38",
+    "range" : "95",
+    "domain" : "2",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "97"
+    "id" : "98"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/RO_0000081",
-    "inverse" : "99",
+    "inverse" : "100",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "62",
+    "range" : "65",
     "annotations" : {
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
@@ -3772,13 +3827,13 @@
       "IRI-based" : "RO_0000081",
       "en" : "role of"
     },
-    "domain" : "55",
+    "domain" : "26",
     "attributes" : [ "object", "external" ],
-    "id" : "98"
+    "id" : "99"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/RO_0000087",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "55",
+    "range" : "26",
     "annotations" : {
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
@@ -3803,138 +3858,138 @@
       "IRI-based" : "RO_0000087",
       "en" : "has role"
     },
-    "domain" : "62",
+    "domain" : "65",
     "attributes" : [ "object", "external" ],
-    "id" : "99"
-  }, {
-    "range" : "40",
-    "domain" : "91",
-    "attributes" : [ "object", "anonymous" ],
     "id" : "100"
   }, {
-    "range" : "40",
-    "domain" : "93",
+    "range" : "42",
+    "domain" : "92",
     "attributes" : [ "object", "anonymous" ],
     "id" : "101"
   }, {
-    "range" : "40",
-    "domain" : "95",
+    "range" : "46",
+    "domain" : "90",
     "attributes" : [ "object", "anonymous" ],
     "id" : "102"
   }, {
-    "range" : "44",
-    "domain" : "89",
+    "range" : "46",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "103"
   }, {
-    "range" : "44",
-    "domain" : "105",
+    "range" : "46",
+    "domain" : "106",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "104"
+    "id" : "105"
   }, {
-    "range" : "70",
-    "domain" : "84",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "106"
-  }, {
-    "range" : "70",
+    "range" : "46",
     "domain" : "108",
     "attributes" : [ "object", "anonymous" ],
     "id" : "107"
   }, {
-    "range" : "70",
+    "range" : "73",
     "domain" : "110",
     "attributes" : [ "object", "anonymous" ],
     "id" : "109"
   }, {
-    "range" : "70",
-    "domain" : "2",
+    "range" : "73",
+    "domain" : "33",
     "attributes" : [ "object", "anonymous" ],
     "id" : "111"
   }, {
-    "range" : "40",
-    "domain" : "89",
+    "range" : "42",
+    "domain" : "90",
     "attributes" : [ "object", "anonymous" ],
     "id" : "112"
   }, {
-    "range" : "40",
-    "domain" : "105",
+    "range" : "42",
+    "domain" : "104",
     "attributes" : [ "object", "anonymous" ],
     "id" : "113"
   }, {
-    "range" : "116",
-    "domain" : "115",
+    "range" : "42",
+    "domain" : "106",
     "attributes" : [ "object", "anonymous" ],
     "id" : "114"
   }, {
-    "range" : "116",
-    "domain" : "118",
+    "range" : "42",
+    "domain" : "108",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "115"
+  }, {
+    "range" : "39",
+    "domain" : "90",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "116"
+  }, {
+    "range" : "39",
+    "domain" : "92",
     "attributes" : [ "object", "anonymous" ],
     "id" : "117"
   }, {
-    "range" : "37",
-    "domain" : "89",
+    "range" : "73",
+    "domain" : "95",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "118"
+  }, {
+    "range" : "73",
+    "domain" : "120",
     "attributes" : [ "object", "anonymous" ],
     "id" : "119"
   }, {
-    "range" : "37",
-    "domain" : "95",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "120"
-  }, {
-    "range" : "66",
+    "range" : "69",
     "domain" : "122",
     "attributes" : [ "object", "anonymous" ],
     "id" : "121"
   }, {
-    "range" : "66",
+    "range" : "125",
     "domain" : "124",
     "attributes" : [ "object", "anonymous" ],
     "id" : "123"
   }, {
-    "range" : "66",
-    "domain" : "126",
+    "range" : "85",
+    "domain" : "127",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "125"
+    "id" : "126"
+  }, {
+    "range" : "130",
+    "domain" : "129",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "128"
+  }, {
+    "range" : "130",
+    "domain" : "132",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "131"
   }, {
     "range" : "129",
-    "domain" : "128",
+    "domain" : "134",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "127"
+    "id" : "133"
   }, {
-    "range" : "81",
-    "domain" : "131",
+    "range" : "129",
+    "domain" : "136",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "130"
+    "id" : "135"
   }, {
-    "range" : "133",
-    "domain" : "116",
+    "range" : "27",
+    "domain" : "125",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "132"
+    "id" : "137"
   }, {
-    "range" : "133",
-    "domain" : "135",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "134"
-  }, {
-    "range" : "1",
-    "domain" : "137",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "136"
-  }, {
-    "range" : "139",
-    "domain" : "55",
+    "range" : "69",
+    "domain" : "139",
     "attributes" : [ "object", "anonymous" ],
     "id" : "138"
   }, {
-    "range" : "139",
-    "domain" : "129",
+    "range" : "69",
+    "domain" : "141",
     "attributes" : [ "object", "anonymous" ],
     "id" : "140"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000185",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "124",
+    "range" : "141",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -3947,9 +4002,9 @@
       "IRI-based" : "BFO_0000185",
       "en" : "has history"
     },
-    "domain" : "70",
+    "domain" : "73",
     "attributes" : [ "object", "external" ],
-    "id" : "141"
+    "id" : "142"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/IAO_0000235",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -3966,14 +4021,14 @@
       "IRI-based" : "IAO_0000235",
       "en" : "denoted by"
     },
-    "domain" : "59",
-    "subproperty" : [ "143" ],
+    "domain" : "62",
+    "subproperty" : [ "144" ],
     "attributes" : [ "object", "external" ],
-    "id" : "142"
+    "id" : "143"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000183",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "146",
+    "range" : "147",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4004,13 +4059,13 @@
       "IRI-based" : "BFO_0000183",
       "en" : "environs"
     },
-    "domain" : "145",
+    "domain" : "146",
     "attributes" : [ "object", "external" ],
-    "id" : "144"
+    "id" : "145"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "148",
+    "range" : "149",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -4023,15 +4078,15 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "93",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "147"
+    "superproperty" : [ "150" ],
+    "domain" : "108",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "148"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000184",
-    "inverse" : "141",
+    "inverse" : "142",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "70",
+    "range" : "73",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4044,9 +4099,9 @@
       "IRI-based" : "BFO_0000184",
       "en" : "history of"
     },
-    "domain" : "124",
-    "attributes" : [ "object", "functional", "external", "inverse functional" ],
-    "id" : "150"
+    "domain" : "141",
+    "attributes" : [ "object", "inverse functional", "functional", "external" ],
+    "id" : "151"
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001007",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -4063,9 +4118,9 @@
       "IRI-based" : "NFDI_0001007",
       "en" : "has value"
     },
-    "domain" : "152",
-    "attributes" : [ "external", "datatype" ],
-    "id" : "151"
+    "domain" : "29",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "152"
   }, {
     "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001006",
     "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
@@ -4082,13 +4137,13 @@
       "IRI-based" : "NFDI_0001006",
       "en" : "has external identifier"
     },
-    "superproperty" : [ "142" ],
+    "superproperty" : [ "143" ],
     "domain" : "154",
     "attributes" : [ "object", "external" ],
-    "id" : "143"
+    "id" : "144"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000066",
-    "inverse" : "144",
+    "inverse" : "145",
     "baseIri" : "http://purl.obolibrary.org/obo",
     "range" : "157",
     "annotations" : {
@@ -4127,7 +4182,7 @@
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "52",
+    "range" : "159",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -4140,14 +4195,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "89",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "90",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "158"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "87",
+    "range" : "88",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -4160,14 +4215,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "89",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "159"
+    "superproperty" : [ "150" ],
+    "domain" : "90",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "160"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "148",
+    "range" : "159",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -4180,14 +4235,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "105",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "160"
+    "superproperty" : [ "150" ],
+    "domain" : "104",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "161"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001003",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "5",
+    "range" : "2",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -4200,34 +4255,14 @@
       "IRI-based" : "PIZZABFO_0001003",
       "en" : "has base"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "38",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "161"
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "148",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "Relates a pizza to a topping that is a part of it.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "PIZZABFO_0001004",
-      "en" : "has topping"
-    },
-    "superproperty" : [ "149" ],
-    "domain" : "89",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "40",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "162"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "52",
+    "range" : "164",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -4240,20 +4275,40 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "105",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "90",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "163"
   }, {
-    "range" : "69",
-    "domain" : "70",
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
+    "range" : "164",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "Relates a pizza to a topping that is a part of it.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "PIZZABFO_0001004",
+      "en" : "has topping"
+    },
+    "superproperty" : [ "150" ],
+    "domain" : "104",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "165"
+  }, {
+    "range" : "72",
+    "domain" : "73",
     "attributes" : [ "object", "anonymous" ],
-    "id" : "164"
+    "id" : "166"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000176",
-    "inverse" : "149",
+    "inverse" : "150",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "70",
+    "range" : "73",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4284,13 +4339,13 @@
       "IRI-based" : "BFO_0000176",
       "en" : "continuant part of"
     },
-    "domain" : "70",
+    "domain" : "73",
     "attributes" : [ "object", "external", "allValues" ],
-    "id" : "165"
+    "id" : "167"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000121",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "19",
+    "range" : "12",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4303,13 +4358,13 @@
       "IRI-based" : "BFO_0000121",
       "en" : "has temporal part"
     },
-    "domain" : "19",
-    "attributes" : [ "object", "external", "allValues", "transitive" ],
-    "id" : "166"
+    "domain" : "12",
+    "attributes" : [ "object", "transitive", "external", "allValues" ],
+    "id" : "168"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000178",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "168",
+    "range" : "170",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4334,15 +4389,15 @@
       "IRI-based" : "BFO_0000178",
       "en" : "has continuant part"
     },
-    "domain" : "168",
-    "subproperty" : [ "169", "170" ],
+    "domain" : "170",
+    "subproperty" : [ "171", "172" ],
     "attributes" : [ "object", "external", "allValues" ],
-    "id" : "167"
+    "id" : "169"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000054",
-    "inverse" : "172",
+    "inverse" : "174",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "66",
+    "range" : "69",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4356,16 +4411,16 @@
         "value" : "has realization",
         "type" : "label"
       } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "b has realization c =Def c realizes b",
-        "type" : "label"
-      } ],
       "altLabel" : [ {
         "identifier" : "altLabel",
         "language" : "en",
         "value" : "realized in",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "b has realization c =Def c realizes b",
         "type" : "label"
       } ],
       "example" : [ {
@@ -4379,13 +4434,13 @@
       "IRI-based" : "BFO_0000054",
       "en" : "has realization"
     },
-    "domain" : "139",
+    "domain" : "27",
     "attributes" : [ "object", "external" ],
-    "id" : "171"
+    "id" : "173"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000178",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "58",
+    "range" : "61",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4410,52 +4465,14 @@
       "IRI-based" : "BFO_0000178",
       "en" : "has continuant part"
     },
-    "domain" : "58",
-    "subproperty" : [ "169", "170" ],
+    "domain" : "61",
+    "subproperty" : [ "171", "172" ],
     "attributes" : [ "object", "external" ],
-    "id" : "149"
-  }, {
-    "iri" : "http://purl.obolibrary.org/obo/BFO_0000176",
-    "inverse" : "149",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "58",
-    "annotations" : {
-      "identifier" : [ {
-        "identifier" : "identifier",
-        "language" : "undefined",
-        "value" : "221-BFO",
-        "type" : "label"
-      } ],
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
-        "language" : "en",
-        "value" : "continuant part of at some time",
-        "type" : "label"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "b continuant part of c =Def b and c are continuants & there is some time t such that b and c exist at t & b continuant part of c at t",
-        "type" : "label"
-      } ],
-      "example" : [ {
-        "identifier" : "example",
-        "language" : "en",
-        "value" : "Milk teeth continuant part of human; surgically removed tumour continuant part of organism",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "BFO_0000176",
-      "en" : "continuant part of"
-    },
-    "domain" : "58",
-    "attributes" : [ "object", "external" ],
-    "id" : "173"
+    "id" : "150"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000055",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "139",
+    "range" : "27",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4486,13 +4503,51 @@
       "IRI-based" : "BFO_0000055",
       "en" : "realizes"
     },
-    "domain" : "66",
+    "domain" : "69",
     "attributes" : [ "object", "external" ],
-    "id" : "172"
+    "id" : "174"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000176",
+    "inverse" : "150",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "range" : "61",
+    "annotations" : {
+      "identifier" : [ {
+        "identifier" : "identifier",
+        "language" : "undefined",
+        "value" : "221-BFO",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "continuant part of at some time",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "b continuant part of c =Def b and c are continuants & there is some time t such that b and c exist at t & b continuant part of c at t",
+        "type" : "label"
+      } ],
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "en",
+        "value" : "Milk teeth continuant part of human; surgically removed tumour continuant part of organism",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "BFO_0000176",
+      "en" : "continuant part of"
+    },
+    "domain" : "61",
+    "attributes" : [ "object", "external" ],
+    "id" : "175"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000121",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "64",
+    "range" : "67",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4505,77 +4560,70 @@
       "IRI-based" : "BFO_0000121",
       "en" : "has temporal part"
     },
-    "domain" : "64",
-    "attributes" : [ "object", "external", "allValues", "transitive" ],
-    "id" : "175"
-  }, {
-    "range" : "133",
-    "domain" : "139",
-    "attributes" : [ "object", "anonymous" ],
-    "id" : "176"
-  }, {
-    "range" : "19",
-    "domain" : "72",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "67",
+    "attributes" : [ "object", "transitive", "external", "allValues" ],
     "id" : "177"
   }, {
-    "range" : "64",
-    "domain" : "65",
+    "range" : "130",
+    "domain" : "27",
     "attributes" : [ "object", "anonymous" ],
     "id" : "178"
   }, {
-    "range" : "66",
-    "domain" : "65",
+    "range" : "12",
+    "domain" : "75",
     "attributes" : [ "object", "anonymous" ],
     "id" : "179"
   }, {
-    "range" : "55",
-    "domain" : "129",
+    "range" : "67",
+    "domain" : "68",
     "attributes" : [ "object", "anonymous" ],
     "id" : "180"
   }, {
-    "range" : "64",
-    "domain" : "66",
+    "range" : "69",
+    "domain" : "68",
     "attributes" : [ "object", "anonymous" ],
     "id" : "181"
   }, {
-    "range" : "65",
-    "domain" : "16",
+    "range" : "26",
+    "domain" : "125",
     "attributes" : [ "object", "anonymous" ],
     "id" : "182"
   }, {
-    "range" : "64",
-    "domain" : "16",
+    "range" : "67",
+    "domain" : "69",
     "attributes" : [ "object", "anonymous" ],
     "id" : "183"
   }, {
-    "range" : "66",
+    "range" : "68",
     "domain" : "16",
     "attributes" : [ "object", "anonymous" ],
     "id" : "184"
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/BFO_0000199",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "72",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "p occupies temporal region t =Def p is a process or process boundary & the spatiotemporal region occupied by p temporally projects onto t",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "BFO_0000199",
-      "en" : "occupies temporal region"
-    },
-    "domain" : "126",
-    "attributes" : [ "object", "functional", "external", "someValues" ],
+    "range" : "67",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "185"
+  }, {
+    "range" : "69",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "186"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/RO_0002234",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "RO_0002234",
+      "en" : "has output"
+    },
+    "superproperty" : [ "30" ],
+    "domain" : "122",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "187"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/RO_0000087",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "73",
+    "range" : "76",
     "annotations" : {
       "IAO_0000112" : [ {
         "identifier" : "IAO_0000112",
@@ -4600,14 +4648,93 @@
       "IRI-based" : "RO_0000087",
       "en" : "has role"
     },
-    "domain" : "71",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "186"
+    "domain" : "74",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "188"
+  }, {
+    "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182",
+    "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
+    "range" : "85",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "The property is a parental relationship between organizations.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "NFDI_0000182",
+      "en" : "has parent organization"
+    },
+    "domain" : "85",
+    "attributes" : [ "object", "external" ],
+    "id" : "189"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000199",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "range" : "75",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "p occupies temporal region t =Def p is a process or process boundary & the spatiotemporal region occupied by p temporally projects onto t",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "BFO_0000199",
+      "en" : "occupies temporal region"
+    },
+    "domain" : "122",
+    "attributes" : [ "object", "functional", "someValues", "external" ],
+    "id" : "190"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/RO_0001025",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "range" : "18",
+    "annotations" : {
+      "IAO_0000112" : [ {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "this rat is located in this cage",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000112",
+        "language" : "en",
+        "value" : "my brain is located in my head",
+        "type" : "label"
+      } ],
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "a relation between two independent continuants, the target and the location, in which the target is entirely within the location",
+        "type" : "label"
+      } ],
+      "IAO_0000116" : [ {
+        "identifier" : "IAO_0000116",
+        "language" : "en",
+        "value" : "Most location relations will only hold at certain times, but this is difficult to specify in OWL. See http://purl.obolibrary.org/obo/ro/docs/temporal-semantics/",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000116",
+        "language" : "en",
+        "value" : "Location as a relation between instances: The primitive instance-level relation c located_in r at t reflects the fact that each continuant is at any given time associated with exactly one spatial region, namely its exact location. Following we can use this relation to define a further instance-level location relation - not between a continuant and the region which it exactly occupies, but rather between one continuant and another. c is located in c1, in this sense, whenever the spatial region occupied by c is part_of the spatial region occupied by c1.    Note that this relation comprehends both the relation of exact location between one continuant and another which obtains when r and r1 are identical (for example, when a portion of fluid exactly fills a cavity), as well as those sorts of inexact location relations which obtain, for example, between brain and head or between ovum and uterus",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "RO_0001025",
+      "en" : "located in"
+    },
+    "domain" : "127",
+    "attributes" : [ "object", "someValues", "transitive", "external" ],
+    "id" : "191"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000066",
-    "inverse" : "144",
+    "inverse" : "145",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "83",
+    "range" : "97",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4638,146 +4765,13 @@
       "IRI-based" : "BFO_0000066",
       "en" : "occurs in"
     },
-    "domain" : "126",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "187"
-  }, {
-    "iri" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182",
-    "baseIri" : "https://nfdi.fiz-karlsruhe.de/ontology",
-    "range" : "81",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "The property is a parental relationship between organizations.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "NFDI_0000182",
-      "en" : "has parent organization"
-    },
-    "domain" : "81",
-    "attributes" : [ "object", "external" ],
-    "id" : "188"
-  }, {
-    "iri" : "http://purl.obolibrary.org/obo/RO_0000081",
-    "inverse" : "99",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "71",
-    "annotations" : {
-      "IAO_0000112" : [ {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "this investigator role is a role of this person",
-        "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "a relation between a role and an independent continuant (the bearer), in which the role specifically depends on the bearer for its existence",
-        "type" : "label"
-      } ],
-      "IAO_0000116" : [ {
-        "identifier" : "IAO_0000116",
-        "language" : "en",
-        "value" : "A role inheres in its bearer at all times for which the role exists, however the role need not be realized at all the times that the role exists.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "RO_0000081",
-      "en" : "role of"
-    },
-    "domain" : "57",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "189"
-  }, {
-    "iri" : "http://purl.obolibrary.org/obo/RO_0001025",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "23",
-    "annotations" : {
-      "IAO_0000112" : [ {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "my brain is located in my head",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "this rat is located in this cage",
-        "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "a relation between two independent continuants, the target and the location, in which the target is entirely within the location",
-        "type" : "label"
-      } ],
-      "IAO_0000116" : [ {
-        "identifier" : "IAO_0000116",
-        "language" : "en",
-        "value" : "Location as a relation between instances: The primitive instance-level relation c located_in r at t reflects the fact that each continuant is at any given time associated with exactly one spatial region, namely its exact location. Following we can use this relation to define a further instance-level location relation - not between a continuant and the region which it exactly occupies, but rather between one continuant and another. c is located in c1, in this sense, whenever the spatial region occupied by c is part_of the spatial region occupied by c1.    Note that this relation comprehends both the relation of exact location between one continuant and another which obtains when r and r1 are identical (for example, when a portion of fluid exactly fills a cavity), as well as those sorts of inexact location relations which obtain, for example, between brain and head or between ovum and uterus",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000116",
-        "language" : "en",
-        "value" : "Most location relations will only hold at certain times, but this is difficult to specify in OWL. See http://purl.obolibrary.org/obo/ro/docs/temporal-semantics/",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "RO_0001025",
-      "en" : "located in"
-    },
-    "domain" : "131",
-    "attributes" : [ "object", "external", "someValues", "transitive" ],
-    "id" : "190"
-  }, {
-    "iri" : "http://purl.obolibrary.org/obo/RO_0000057",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "38",
-    "annotations" : {
-      "IAO_0000112" : [ {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "this blood coagulation has participant this blood clot",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "this process has participant this input material (or this output material)",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000112",
-        "language" : "en",
-        "value" : "this investigation has participant this investigator",
-        "type" : "label"
-      } ],
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "a relation between a process and a continuant, in which the continuant is somehow involved in the process",
-        "type" : "label"
-      } ],
-      "IAO_0000116" : [ {
-        "identifier" : "IAO_0000116",
-        "language" : "en",
-        "value" : "Has_participant is a primitive instance-level relation between a process, a continuant, and a time at which the continuant participates in some way in the process. The relation obtains, for example, when this particular process of oxygen exchange across this particular alveolar membrane has_participant this particular sample of hemoglobin at this particular time.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "RO_0000057",
-      "en" : "has participant"
-    },
-    "domain" : "126",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "191"
+    "domain" : "122",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "192"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000055",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "57",
+    "range" : "80",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4808,38 +4802,18 @@
       "IRI-based" : "BFO_0000055",
       "en" : "realizes"
     },
-    "domain" : "126",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "192"
-  }, {
-    "range" : "118",
-    "domain" : "115",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "122",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "193"
   }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "46",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "Relates a pizza to a topping that is a part of it.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "PIZZABFO_0001004",
-      "en" : "has topping"
-    },
-    "superproperty" : [ "149" ],
-    "domain" : "37",
-    "attributes" : [ "object", "external", "someValues" ],
+    "range" : "136",
+    "domain" : "134",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "194"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "31",
+    "range" : "48",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -4852,54 +4826,35 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "42",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "39",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "195"
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/BFO_0000196",
-    "inverse" : "197",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "118",
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
+    "range" : "54",
     "annotations" : {
-      "identifier" : [ {
-        "identifier" : "identifier",
-        "language" : "undefined",
-        "value" : "053-BFO",
-        "type" : "label"
-      } ],
-      "prefLabel" : [ {
-        "identifier" : "prefLabel",
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
         "language" : "en",
-        "value" : "bearer of",
-        "type" : "label"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "b bearer of c =Def c inheres in b",
-        "type" : "label"
-      } ],
-      "example" : [ {
-        "identifier" : "example",
-        "language" : "en",
-        "value" : "A patch of ink is the bearer of a colour quality; an organism is the bearer of a temperature quality",
+        "value" : "Relates a pizza to a topping that is a part of it.",
         "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "BFO_0000196",
-      "en" : "bearer of"
+      "IRI-based" : "PIZZABFO_0001004",
+      "en" : "has topping"
     },
-    "superproperty" : [ "198" ],
-    "domain" : "31",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "44",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "196"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000196",
-    "inverse" : "197",
+    "inverse" : "198",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "60",
+    "range" : "136",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4930,14 +4885,53 @@
       "IRI-based" : "BFO_0000196",
       "en" : "bearer of"
     },
-    "superproperty" : [ "198" ],
-    "domain" : "200",
+    "superproperty" : [ "199" ],
+    "domain" : "54",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "197"
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000196",
+    "inverse" : "198",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "range" : "63",
+    "annotations" : {
+      "identifier" : [ {
+        "identifier" : "identifier",
+        "language" : "undefined",
+        "value" : "053-BFO",
+        "type" : "label"
+      } ],
+      "prefLabel" : [ {
+        "identifier" : "prefLabel",
+        "language" : "en",
+        "value" : "bearer of",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "b bearer of c =Def c inheres in b",
+        "type" : "label"
+      } ],
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "en",
+        "value" : "A patch of ink is the bearer of a colour quality; an organism is the bearer of a temperature quality",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "BFO_0000196",
+      "en" : "bearer of"
+    },
+    "superproperty" : [ "199" ],
+    "domain" : "201",
     "attributes" : [ "object", "external" ],
-    "id" : "199"
+    "id" : "200"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000197",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "200",
+    "range" : "201",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -4968,15 +4962,15 @@
       "IRI-based" : "BFO_0000197",
       "en" : "inheres in"
     },
-    "superproperty" : [ "201" ],
-    "domain" : "60",
+    "superproperty" : [ "202" ],
+    "domain" : "63",
     "attributes" : [ "object", "external" ],
-    "id" : "197"
+    "id" : "198"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000194",
-    "inverse" : "201",
+    "inverse" : "202",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "60",
+    "range" : "63",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -5013,14 +5007,14 @@
       "IRI-based" : "BFO_0000194",
       "en" : "specifically depended on by"
     },
-    "domain" : "200",
-    "subproperty" : [ "199" ],
+    "domain" : "201",
+    "subproperty" : [ "200" ],
     "attributes" : [ "object", "external" ],
-    "id" : "198"
+    "id" : "199"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "48",
+    "range" : "50",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5033,14 +5027,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "44",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "202"
+    "superproperty" : [ "150" ],
+    "domain" : "46",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "203"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000195",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "200",
+    "range" : "201",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -5066,16 +5060,16 @@
         "value" : "(Elucidation) specifically depends on is a relation between a specifically dependent continuant b and specifically dependent continuant or independent continuant that is not a spatial region c such that b and c share no parts in common & b is of a nature such that at all times t it cannot exist unless c exists & b is not a boundary of c",
         "type" : "label"
       } ],
-      "example" : [ {
-        "identifier" : "example",
-        "language" : "en",
-        "value" : "A shape specifically depends on the shaped object; hue, saturation and brightness of a colour sample specifically depends on each other",
-        "type" : "label"
-      } ],
       "scopeNote" : [ {
         "identifier" : "scopeNote",
         "language" : "en",
         "value" : "The analogue of specifically depends on for occurrents is has participant.",
+        "type" : "label"
+      } ],
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "en",
+        "value" : "A shape specifically depends on the shaped object; hue, saturation and brightness of a colour sample specifically depends on each other",
         "type" : "label"
       } ]
     },
@@ -5083,14 +5077,14 @@
       "IRI-based" : "BFO_0000195",
       "en" : "specifically depends on"
     },
-    "domain" : "60",
-    "subproperty" : [ "197" ],
+    "domain" : "63",
+    "subproperty" : [ "198" ],
     "attributes" : [ "object", "external" ],
-    "id" : "201"
+    "id" : "202"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "148",
+    "range" : "23",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5103,10 +5097,10 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "95",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "203"
+    "superproperty" : [ "150" ],
+    "domain" : "92",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "204"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000199",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -5123,13 +5117,13 @@
       "IRI-based" : "BFO_0000199",
       "en" : "occupies temporal region"
     },
-    "domain" : "205",
+    "domain" : "206",
     "attributes" : [ "object", "functional", "external" ],
-    "id" : "204"
+    "id" : "205"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "52",
+    "range" : "159",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5142,34 +5136,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "95",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "208"
-  }, {
-    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
-    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "210",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "en",
-        "value" : "Relates a pizza to a topping that is a part of it.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "PIZZABFO_0001004",
-      "en" : "has topping"
-    },
-    "superproperty" : [ "149" ],
-    "domain" : "91",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "92",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "209"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "148",
+    "range" : "159",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5182,9 +5156,29 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "91",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "106",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "210"
+  }, {
+    "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
+    "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
+    "range" : "164",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "en",
+        "value" : "Relates a pizza to a topping that is a part of it.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "PIZZABFO_0001004",
+      "en" : "has topping"
+    },
+    "superproperty" : [ "150" ],
+    "domain" : "106",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "211"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
@@ -5202,14 +5196,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "95",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "92",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "212"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "137",
+    "range" : "164",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5222,9 +5216,9 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "95",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "92",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "214"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
@@ -5242,14 +5236,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "93",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "108",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "215"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "218",
+    "range" : "164",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5262,14 +5256,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "93",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "108",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "217"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "52",
+    "range" : "219",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5282,14 +5276,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "91",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "219"
+    "superproperty" : [ "150" ],
+    "domain" : "106",
+    "attributes" : [ "object", "someValues", "external" ],
+    "id" : "218"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "52",
+    "range" : "159",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5302,39 +5296,39 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "93",
-    "attributes" : [ "object", "external", "someValues" ],
+    "superproperty" : [ "150" ],
+    "domain" : "108",
+    "attributes" : [ "object", "someValues", "external" ],
     "id" : "220"
   }, {
-    "range" : "63",
-    "domain" : "16",
+    "range" : "62",
+    "domain" : "61",
     "attributes" : [ "object", "anonymous" ],
     "id" : "221"
   }, {
-    "range" : "63",
-    "domain" : "66",
+    "range" : "66",
+    "domain" : "16",
     "attributes" : [ "object", "anonymous" ],
     "id" : "222"
   }, {
-    "range" : "59",
-    "domain" : "63",
+    "range" : "65",
+    "domain" : "72",
     "attributes" : [ "object", "anonymous" ],
     "id" : "223"
   }, {
-    "range" : "59",
-    "domain" : "58",
+    "range" : "62",
+    "domain" : "66",
     "attributes" : [ "object", "anonymous" ],
     "id" : "224"
   }, {
-    "range" : "63",
-    "domain" : "65",
+    "range" : "66",
+    "domain" : "69",
     "attributes" : [ "object", "anonymous" ],
     "id" : "225"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "2",
+    "range" : "33",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5347,14 +5341,14 @@
       "IRI-based" : "PIZZABFO_0001004",
       "en" : "has topping"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "38",
+    "superproperty" : [ "150" ],
+    "domain" : "40",
     "attributes" : [ "object", "external" ],
-    "id" : "169"
+    "id" : "171"
   }, {
     "iri" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001003",
     "baseIri" : "https://ebrahimnorouzi.github.io/pizza-bfo",
-    "range" : "5",
+    "range" : "2",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -5367,90 +5361,90 @@
       "IRI-based" : "PIZZABFO_0001003",
       "en" : "has base"
     },
-    "superproperty" : [ "149" ],
-    "domain" : "38",
+    "superproperty" : [ "150" ],
+    "domain" : "40",
     "attributes" : [ "object", "external" ],
-    "id" : "170"
+    "id" : "172"
   }, {
-    "range" : "63",
-    "domain" : "64",
+    "range" : "66",
+    "domain" : "68",
     "attributes" : [ "object", "anonymous" ],
     "id" : "226"
   }, {
-    "range" : "58",
-    "domain" : "62",
+    "range" : "66",
+    "domain" : "67",
     "attributes" : [ "object", "anonymous" ],
     "id" : "227"
   }, {
-    "range" : "8",
-    "domain" : "174",
+    "range" : "61",
+    "domain" : "63",
     "attributes" : [ "object", "anonymous" ],
     "id" : "228"
   }, {
-    "range" : "6",
-    "domain" : "9",
+    "range" : "8",
+    "domain" : "176",
     "attributes" : [ "object", "anonymous" ],
     "id" : "229"
   }, {
-    "range" : "58",
-    "domain" : "61",
+    "range" : "61",
+    "domain" : "65",
     "attributes" : [ "object", "anonymous" ],
     "id" : "230"
   }, {
-    "range" : "58",
-    "domain" : "60",
+    "range" : "61",
+    "domain" : "64",
     "attributes" : [ "object", "anonymous" ],
     "id" : "231"
   }, {
     "range" : "6",
-    "domain" : "8",
+    "domain" : "9",
     "attributes" : [ "object", "anonymous" ],
     "id" : "232"
   }, {
-    "range" : "48",
-    "domain" : "218",
+    "range" : "6",
+    "domain" : "8",
     "attributes" : [ "object", "anonymous" ],
     "id" : "233"
   }, {
-    "range" : "48",
-    "domain" : "216",
+    "range" : "50",
+    "domain" : "149",
     "attributes" : [ "object", "anonymous" ],
     "id" : "234"
   }, {
-    "range" : "29",
-    "domain" : "210",
+    "range" : "50",
+    "domain" : "216",
     "attributes" : [ "object", "anonymous" ],
     "id" : "235"
   }, {
-    "range" : "108",
-    "domain" : "5",
+    "range" : "52",
+    "domain" : "164",
     "attributes" : [ "object", "anonymous" ],
     "id" : "236"
   }, {
-    "range" : "46",
-    "domain" : "87",
+    "range" : "52",
+    "domain" : "219",
     "attributes" : [ "object", "anonymous" ],
     "id" : "237"
   }, {
     "range" : "48",
-    "domain" : "148",
+    "domain" : "88",
     "attributes" : [ "object", "anonymous" ],
     "id" : "238"
   }, {
-    "range" : "46",
-    "domain" : "213",
+    "range" : "50",
+    "domain" : "159",
     "attributes" : [ "object", "anonymous" ],
     "id" : "239"
   }, {
-    "range" : "61",
-    "domain" : "62",
+    "range" : "48",
+    "domain" : "213",
     "attributes" : [ "object", "anonymous" ],
     "id" : "240"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000176",
-    "inverse" : "149",
+    "inverse" : "150",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "62",
+    "range" : "65",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -5481,24 +5475,29 @@
       "IRI-based" : "BFO_0000176",
       "en" : "continuant part of"
     },
-    "domain" : "62",
+    "domain" : "65",
     "attributes" : [ "object", "external", "allValues" ],
     "id" : "241"
   }, {
-    "range" : "60",
-    "domain" : "62",
+    "range" : "63",
+    "domain" : "65",
     "attributes" : [ "object", "anonymous" ],
     "id" : "242"
   }, {
-    "range" : "61",
-    "domain" : "60",
+    "range" : "64",
+    "domain" : "65",
     "attributes" : [ "object", "anonymous" ],
     "id" : "243"
   }, {
+    "range" : "64",
+    "domain" : "63",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "244"
+  }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000176",
-    "inverse" : "149",
+    "inverse" : "150",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "68",
+    "range" : "71",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -5529,29 +5528,29 @@
       "IRI-based" : "BFO_0000176",
       "en" : "continuant part of"
     },
-    "domain" : "68",
+    "domain" : "71",
     "attributes" : [ "object", "external", "allValues" ],
-    "id" : "244"
-  }, {
-    "range" : "14",
-    "domain" : "68",
-    "attributes" : [ "object", "anonymous" ],
     "id" : "245"
   }, {
-    "range" : "168",
-    "domain" : "68",
+    "range" : "5",
+    "domain" : "71",
     "attributes" : [ "object", "anonymous" ],
     "id" : "246"
   }, {
-    "range" : "168",
-    "domain" : "14",
+    "range" : "170",
+    "domain" : "71",
     "attributes" : [ "object", "anonymous" ],
     "id" : "247"
   }, {
+    "range" : "170",
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "248"
+  }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000176",
-    "inverse" : "149",
+    "inverse" : "150",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "58",
+    "range" : "61",
     "annotations" : {
       "identifier" : [ {
         "identifier" : "identifier",
@@ -5582,88 +5581,88 @@
       "IRI-based" : "BFO_0000176",
       "en" : "continuant part of"
     },
-    "domain" : "58",
+    "domain" : "61",
     "attributes" : [ "object", "external", "allValues" ],
-    "id" : "248"
-  }, {
-    "range" : "63",
-    "domain" : "58",
-    "attributes" : [ "object", "anonymous" ],
     "id" : "249"
   }, {
-    "range" : "69",
-    "domain" : "168",
+    "range" : "66",
+    "domain" : "61",
     "attributes" : [ "object", "anonymous" ],
     "id" : "250"
   }, {
-    "range" : "60",
-    "domain" : "133",
+    "range" : "72",
+    "domain" : "170",
     "attributes" : [ "object", "anonymous" ],
     "id" : "251"
   }, {
-    "range" : "69",
-    "domain" : "14",
+    "range" : "63",
+    "domain" : "130",
     "attributes" : [ "object", "anonymous" ],
     "id" : "252"
   }, {
-    "range" : "69",
-    "domain" : "68",
+    "range" : "72",
+    "domain" : "5",
     "attributes" : [ "object", "anonymous" ],
     "id" : "253"
   }, {
-    "range" : "71",
-    "domain" : "81",
+    "range" : "72",
+    "domain" : "71",
     "attributes" : [ "object", "anonymous" ],
     "id" : "254"
   }, {
-    "range" : "73",
-    "domain" : "76",
+    "range" : "74",
+    "domain" : "85",
     "attributes" : [ "object", "anonymous" ],
     "id" : "255"
   }, {
-    "range" : "60",
-    "domain" : "139",
+    "range" : "76",
+    "domain" : "80",
     "attributes" : [ "object", "anonymous" ],
     "id" : "256"
   }, {
-    "range" : "9",
-    "domain" : "207",
+    "range" : "63",
+    "domain" : "27",
     "attributes" : [ "object", "anonymous" ],
     "id" : "257"
   }, {
-    "range" : "73",
-    "domain" : "75",
+    "range" : "9",
+    "domain" : "208",
     "attributes" : [ "object", "anonymous" ],
     "id" : "258"
   }, {
-    "range" : "73",
-    "domain" : "74",
+    "range" : "76",
+    "domain" : "79",
     "attributes" : [ "object", "anonymous" ],
     "id" : "259"
   }, {
-    "range" : "16",
-    "domain" : "19",
+    "range" : "76",
+    "domain" : "78",
     "attributes" : [ "object", "anonymous" ],
     "id" : "260"
   }, {
-    "range" : "62",
-    "domain" : "70",
+    "range" : "76",
+    "domain" : "77",
     "attributes" : [ "object", "anonymous" ],
     "id" : "261"
   }, {
-    "range" : "62",
-    "domain" : "69",
+    "range" : "65",
+    "domain" : "74",
     "attributes" : [ "object", "anonymous" ],
     "id" : "262"
   }, {
-    "range" : "16",
-    "domain" : "72",
+    "range" : "65",
+    "domain" : "73",
     "attributes" : [ "object", "anonymous" ],
     "id" : "263"
   }, {
-    "range" : "62",
-    "domain" : "71",
+    "range" : "16",
+    "domain" : "12",
     "attributes" : [ "object", "anonymous" ],
     "id" : "264"
+  }, {
+    "range" : "16",
+    "domain" : "75",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "265"
   } ]
 }

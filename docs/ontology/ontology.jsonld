@@ -19,63 +19,100 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid100",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002"
-    }, {
-      "@id" : "_:genid102"
-    } ]
+  "@id" : "_:genid101",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007"
   } ]
 }, {
   "@id" : "_:genid102",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001030"
-  } ]
-}, {
-  "@id" : "_:genid104",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001030"
-  } ]
-}, {
-  "@id" : "_:genid105",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
       "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
     }, {
-      "@id" : "_:genid107"
+      "@id" : "_:genid104"
     } ]
   } ]
 }, {
-  "@id" : "_:genid107",
+  "@id" : "_:genid104",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001031"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001008"
+  } ]
+}, {
+  "@id" : "_:genid106",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001008"
+  } ]
+}, {
+  "@id" : "_:genid107",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002"
+    }, {
+      "@id" : "_:genid109"
+    } ]
   } ]
 }, {
   "@id" : "_:genid109",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001030"
+  } ]
+}, {
+  "@id" : "_:genid111",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000196"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001030"
+  } ]
+}, {
+  "@id" : "_:genid112",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
+    }, {
+      "@id" : "_:genid114"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid114",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001031"
   } ]
 }, {
-  "@id" : "_:genid110",
+  "@id" : "_:genid116",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001031"
+  } ]
+}, {
+  "@id" : "_:genid117",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0001025"
@@ -84,16 +121,38 @@
     "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000106"
   } ]
 }, {
-  "@id" : "_:genid111",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000081"
+  "@id" : "_:genid118",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
   } ]
 }, {
-  "@id" : "_:genid112",
+  "@id" : "_:genid119",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "An agent role that is realized in pizza baking."
+  } ]
+}, {
+  "@id" : "_:genid120",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000055"
@@ -102,7 +161,7 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035"
   } ]
 }, {
-  "@id" : "_:genid113",
+  "@id" : "_:genid121",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000066"
@@ -111,7 +170,7 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033"
   } ]
 }, {
-  "@id" : "_:genid114",
+  "@id" : "_:genid122",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000199"
@@ -120,91 +179,63 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000038"
   } ]
 }, {
-  "@id" : "_:genid115",
+  "@id" : "_:genid123",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000057"
+    "@id" : "http://purl.obolibrary.org/obo/RO_0002234"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
   } ]
 }, {
-  "@id" : "_:genid116",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "http://purl.obolibrary.org/obo/BFO_0000004"
-    }, {
-      "@id" : "_:genid118"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid118",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000087"
+  "@id" : "_:genid124",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
-  } ]
-}, {
-  "@id" : "_:genid120",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000087"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
-  } ]
-}, {
-  "@id" : "_:genid121",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
-    }, {
-      "@id" : "_:genid123"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid123",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000054"
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/IAO_0000444"
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid123"
   } ]
 }, {
   "@id" : "_:genid125",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A process in which an agent in the pizza baker role bakes dough and toppings in a pizza oven, and which has a pizza as its output."
+  } ]
+}, {
+  "@id" : "_:genid126",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "http://purl.obolibrary.org/obo/BFO_0000023"
-    }, {
-      "@id" : "_:genid127"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid127",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000081"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102"
-  } ]
-}, {
-  "@id" : "_:genid129",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
-  "http://www.w3.org/2002/07/owl#members" : [ {
-    "@list" : [ {
       "@id" : "http://purl.obolibrary.org/obo/BFO_0000004"
     }, {
-      "@id" : "http://purl.obolibrary.org/obo/BFO_0000020"
-    }, {
-      "@id" : "http://purl.obolibrary.org/obo/BFO_0000031"
+      "@id" : "_:genid128"
     } ]
+  } ]
+}, {
+  "@id" : "_:genid128",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
   } ]
 }, {
   "@id" : "_:genid13",
@@ -217,7 +248,66 @@
     } ]
   } ]
 }, {
+  "@id" : "_:genid130",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
+  } ]
+}, {
+  "@id" : "_:genid131",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
+    }, {
+      "@id" : "_:genid133"
+    } ]
+  } ]
+}, {
   "@id" : "_:genid133",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000054"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000444"
+  } ]
+}, {
+  "@id" : "_:genid135",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://purl.obolibrary.org/obo/BFO_0000023"
+    }, {
+      "@id" : "_:genid137"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid137",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000081"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102"
+  } ]
+}, {
+  "@id" : "_:genid139",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "http://purl.obolibrary.org/obo/BFO_0000004"
+    }, {
+      "@id" : "http://purl.obolibrary.org/obo/BFO_0000020"
+    }, {
+      "@id" : "http://purl.obolibrary.org/obo/BFO_0000031"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid143",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -229,7 +319,7 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid137",
+  "@id" : "_:genid147",
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
@@ -540,21 +630,34 @@
   } ]
 }, {
   "@id" : "_:genid74",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000030"
   } ]
 }, {
   "@id" : "_:genid75",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "An object that is the baked dough of a pizza, on which its toppings rest, and that is part of the pizza."
   } ]
 }, {
   "@id" : "_:genid76",
@@ -572,16 +675,23 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001015"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
   } ]
 }, {
   "@id" : "_:genid78",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping and a tomato topping."
   } ]
 }, {
   "@id" : "_:genid79",
@@ -599,7 +709,7 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001012"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001015"
   } ]
 }, {
   "@id" : "_:genid81",
@@ -608,16 +718,23 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001013"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
   } ]
 }, {
   "@id" : "_:genid82",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."
   } ]
 }, {
   "@id" : "_:genid83",
@@ -635,7 +752,7 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001012"
   } ]
 }, {
   "@id" : "_:genid85",
@@ -644,7 +761,7 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001017"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001013"
   } ]
 }, {
   "@id" : "_:genid86",
@@ -653,16 +770,23 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
   } ]
 }, {
   "@id" : "_:genid87",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001014"
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping and a tomato topping."
   } ]
 }, {
   "@id" : "_:genid88",
@@ -671,7 +795,7 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011"
   } ]
 }, {
   "@id" : "_:genid89",
@@ -680,17 +804,32 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001019"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
   } ]
 }, {
   "@id" : "_:genid90",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
-    }, {
-      "@id" : "_:genid92"
-    } ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001017"
+  } ]
+}, {
+  "@id" : "_:genid91",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."
   } ]
 }, {
   "@id" : "_:genid92",
@@ -699,7 +838,16 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011"
+  } ]
+}, {
+  "@id" : "_:genid93",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001014"
   } ]
 }, {
   "@id" : "_:genid94",
@@ -708,26 +856,42 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016"
   } ]
 }, {
   "@id" : "_:genid95",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
-    "@list" : [ {
-      "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
-    }, {
-      "@id" : "_:genid97"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid97",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001008"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001019"
+  } ]
+}, {
+  "@id" : "_:genid96",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@value" : "OntoBoard assistant (anthropic claude-opus-5-5)"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."
+  } ]
+}, {
+  "@id" : "_:genid97",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
+    }, {
+      "@id" : "_:genid99"
+    } ]
   } ]
 }, {
   "@id" : "_:genid99",
@@ -736,7 +900,7 @@
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001008"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007"
   } ]
 }, {
   "@id" : "http://purl.obolibrary.org/obo/BFO_0000001",
@@ -2300,6 +2464,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000002"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
   } ]
 }, {
   "@id" : "http://purl.obolibrary.org/obo/RO_0000059",
@@ -2408,7 +2575,20 @@
     "@id" : "_:genid45"
   } ]
 }, {
+  "@id" : "http://purl.obolibrary.org/obo/RO_0002234",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has output"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000057"
+  } ]
+}, {
   "@id" : "http://purl.org/dc/elements/1.1/identifier",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/contributor",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/created",
@@ -2425,6 +2605,15 @@
 }, {
   "@id" : "http://purl.org/dc/terms/title",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.w3.org/2000/01/rdf-schema#label",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.w3.org/2001/XMLSchema#date",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ]
 }, {
   "@id" : "http://www.w3.org/2004/02/skos/core#altLabel",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
@@ -2464,14 +2653,14 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "The baked dough of a pizza that its toppings rest on, a part of the pizza."
+    "@value" : "An object that is the baked dough of a pizza, on which its toppings rest, and that is part of the pizza."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "pizza base"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000024"
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000030"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002",
@@ -2760,7 +2949,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato."
+    "@value" : "A named pizza that has a mozzarella topping and a tomato topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -2771,16 +2960,16 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001026"
   }, {
-    "@id" : "_:genid74"
+    "@id" : "_:genid76"
   }, {
-    "@id" : "_:genid75"
+    "@id" : "_:genid77"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato, spicy salami."
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -2795,46 +2984,22 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001032"
   }, {
-    "@id" : "_:genid76"
+    "@id" : "_:genid79"
   }, {
-    "@id" : "_:genid77"
+    "@id" : "_:genid80"
   }, {
-    "@id" : "_:genid78"
+    "@id" : "_:genid81"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, parmesan, gorgonzola, tomato."
+    "@value" : "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping and a tomato topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "quattro formaggi"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020"
-  }, {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001026"
-  }, {
-    "@id" : "_:genid79"
-  }, {
-    "@id" : "_:genid80"
-  }, {
-    "@id" : "_:genid81"
-  }, {
-    "@id" : "_:genid82"
-  } ]
-}, {
-  "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato, mushroom."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "funghi"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020"
@@ -2846,13 +3011,37 @@
     "@id" : "_:genid84"
   }, {
     "@id" : "_:genid85"
+  }, {
+    "@id" : "_:genid86"
+  } ]
+}, {
+  "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@language" : "en",
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "funghi"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020"
+  }, {
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001026"
+  }, {
+    "@id" : "_:genid88"
+  }, {
+    "@id" : "_:genid89"
+  }, {
+    "@id" : "_:genid90"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A named pizza topped with mozzarella, tomato, ham, pineapple."
+    "@value" : "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -2865,13 +3054,13 @@
   }, {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001027"
   }, {
-    "@id" : "_:genid86"
+    "@id" : "_:genid92"
   }, {
-    "@id" : "_:genid87"
+    "@id" : "_:genid93"
   }, {
-    "@id" : "_:genid88"
+    "@id" : "_:genid94"
   }, {
-    "@id" : "_:genid89"
+    "@id" : "_:genid95"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001026",
@@ -2887,10 +3076,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
   }, {
-    "@id" : "_:genid94"
+    "@id" : "_:genid101"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid90"
+    "@id" : "_:genid97"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001027",
@@ -2906,10 +3095,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
   }, {
-    "@id" : "_:genid99"
+    "@id" : "_:genid106"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid95"
+    "@id" : "_:genid102"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001028",
@@ -2970,10 +3159,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002"
   }, {
-    "@id" : "_:genid104"
+    "@id" : "_:genid111"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid100"
+    "@id" : "_:genid107"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001032",
@@ -2989,10 +3178,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000"
   }, {
-    "@id" : "_:genid109"
+    "@id" : "_:genid116"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid105"
+    "@id" : "_:genid112"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033",
@@ -3022,30 +3211,28 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000245"
   }, {
-    "@id" : "_:genid110"
+    "@id" : "_:genid117"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "The role of an agent who bakes pizzas, realized in pizza baking."
+    "@value" : "An agent role that is realized in pizza baking."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "pizza baker role"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000023"
-  }, {
-    "@id" : "_:genid111"
+    "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@language" : "en",
-    "@value" : "A process in which a pizza is baked in a pizza oven by an agent in the pizza baker role."
+    "@value" : "A process in which an agent in the pizza baker role bakes dough and toppings in a pizza oven, and which has a pizza as its output."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -3054,13 +3241,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000015"
   }, {
-    "@id" : "_:genid112"
+    "@id" : "_:genid120"
   }, {
-    "@id" : "_:genid113"
+    "@id" : "_:genid121"
   }, {
-    "@id" : "_:genid114"
+    "@id" : "_:genid122"
   }, {
-    "@id" : "_:genid115"
+    "@id" : "_:genid123"
   } ]
 }, {
   "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl",
@@ -3081,10 +3268,10 @@
     "@value" : "Pizza BFO Ontology"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.1.0"
+    "@id" : "https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.2.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "1.1.0"
+    "@value" : "1.2.0"
   } ]
 }, {
   "@id" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000005",
@@ -3110,10 +3297,10 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000004"
   }, {
-    "@id" : "_:genid120"
+    "@id" : "_:genid130"
   } ],
   "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
-    "@id" : "_:genid116"
+    "@id" : "_:genid126"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -3200,7 +3387,7 @@
     "@value" : "publisher role"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid121"
+    "@id" : "_:genid131"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -3228,7 +3415,7 @@
     "@value" : "agent role"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid125"
+    "@id" : "_:genid135"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",

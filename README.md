@@ -4,7 +4,8 @@ A pizza ontology aligned to **BFO 2020** - the version of the Basic Formal Ontol
 NFDIcore 3.0.5 builds on - and made from the **BFO and NFDIcore design patterns** that come with
 [OntoBoard](https://ebrahimnorouzi.github.io/ontoboard/). It is a test bed for OntoBoard: every
 step below is one OntoBoard menu action, every iteration ends in a release with a semantic
-version, and every release is a git tag.
+version, and every release is a git tag. Versions up to 1.1.0 were made with OntoBoard 1.153.0;
+version 1.2.0 with OntoBoard 1.160.0 and its assistant, drafting with Claude Opus 5.5.
 
 | | |
 |---|---|
@@ -14,7 +15,8 @@ version, and every release is a git tag.
 | Documentation | [The ontology's documentation page](https://ebrahimnorouzi.github.io/pizza-bfo/ontology/index-en.html), written by *OntoBoard > Build and release > Documentation...* (Widoco); the [project site](https://ebrahimnorouzi.github.io/pizza-bfo/) |
 | Terms | numbered from the project's ID range: `PIZZABFO_0001000` and up |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Built with | OntoBoard 1.153.0 in Protégé: an ODK project, its targets run by OntoBoard itself - nothing else installed, no Docker |
+| Built with | OntoBoard 1.153.0 (up to v1.1.0) and 1.160.0 (v1.2.0) in Protégé: an ODK project, its targets run by OntoBoard itself - nothing else installed, no Docker |
+| Assistant | Claude Opus 5.5 (`claude-opus-5-5`) through OntoBoard's assistant, for v1.2.0. Its conversation about the ontology is released with the project in [`src/ontology/assistant/conversations/released/`](src/ontology/assistant/conversations/released/), and every axiom of the ontology accepted from it says so: `dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)"`. The knowledge graph's sheets have an assistant column of their own; OntoBoard 1.160.0 does not save that conversation, and the rows it proposed are sheet rows like any other |
 
 ## Made again with OntoBoard 1.153.0
 
@@ -50,9 +52,12 @@ They are declared in ODK's configuration, `src/ontology/pizzabfo-odk.yaml`.
 | `nfdi-role-borne-by-agent` | pattern library (NFDIcore) | role of, agent |
 | `nfdi-temporal-region` | pattern library (NFDIcore) | one-dimensional temporal region, first and last instant |
 | `nfdi-organization-identified-located` | pattern library (NFDIcore) | organization, located in, city |
+| `ro` | RO, `http://purl.obolibrary.org/obo/ro.owl` | has output (v1.2.0), chosen with *Find terms in another ontology...* on the assistant's advice; a MIREOT module of 13 axioms: has output under has participant, with their labels |
 
 The patterns are modules of the project's own (`module_type: custom`): ODK's refresh leaves them
-as they are, and importing the pattern again changes them. Several bring the same terms -
+as they are, and importing the pattern again changes them. So is `ro`, with `mirror_type:
+no_mirror` like the patterns: ODK's BOT module for one term was 912 axioms (it is cut for every
+term the edit file uses, individuals included), so the module is a MIREOT one, kept as it is. Several bring the same terms -
 *bearer of*, *agent*, IAO's *information content entity* - and two of them word that last one
 differently; *Imported terms...* shows both in its *Also in* column. The quality report is about
 this project's own terms only, as ODK's is.
@@ -60,10 +65,15 @@ this project's own terms only, as ODK's is.
 ## What you need
 
 1. [Protégé Desktop](https://protege.stanford.edu/) 5.5.0 or 5.6.x.
-2. OntoBoard **1.153.0**: put `ontoboard-1.153.0.jar` in Protégé's `plugins` folder (remove any
-   other `ontoboard-*.jar` first) and restart Protégé.
+2. OntoBoard **1.160.0**: put `ontoboard-1.160.0.jar` in Protégé's `plugins` folder (remove any
+   other `ontoboard-*.jar` first) and restart Protégé. Versions up to 1.1.0 were made with
+   OntoBoard 1.153.0.
 3. *OntoBoard > Run self-test*: the line `Build and release > Build (nothing installed) | ok` means
    that ODK's targets run inside Protégé.
+4. For the assistant (v1.2.0): a model. *OntoBoard > Assistant > Set up a model...* takes a local
+   model or, as here, the preset **Anthropic** with your own key in the environment variable
+   `ANTHROPIC_API_KEY`. Before anything leaves the machine, OntoBoard says how much it sends and
+   where, and asks.
 
 ## The steps
 
@@ -155,12 +165,91 @@ not make it again.
 `kg/templates/06_instants.tsv` does; *Template...* warns about a value written the other way when
 the property declares a datatype.
 
+### v1.2.0 - where the base and the baker's role belong, what a baking makes, and a second day
+
+Made with OntoBoard 1.160.0 and its assistant. The assistant proposes; OntoBoard shows each
+proposal as a card, checks it with a reasoner on a copy before you accept it, and records the
+accepted ones.
+
+1. *OntoBoard > Assistant > Set up a model...*: preset **Anthropic**, model `claude-opus-5-5`,
+   *Test connection*. Tick *Save conversations in this project* (→ *Release with the project*) and
+   *Name the model on what I accept (provenance)*. In the assistant's column, role **Ontology
+   expert**.
+2. *OntoBoard > Assistant > What next?*: CQ6, *which role does a baker realize in a baking?*, has
+   no test. Its card writes
+   [`src/sparql/which_role_does_a_baker_realize_in_a_baking.rq`](src/sparql/which_role_does_a_baker_realize_in_a_baking.rq).
+   The *Test* column of [`docs/xd/requirements.md`](docs/xd/requirements.md) names each
+   question's test.
+3. With `pizza base`, `fiat object part`, `object` and the class hierarchy as context: *is pizza
+   base under the right BFO 2020 class?* The assistant reads BFO's elucidations: a base meets its
+   toppings at a real change of material, not at a fiat surface, and is a causally unified, maximal
+   piece of baked dough - an `object`, which may be part of another object. Accept its two cards:
+   `pizza base` under `object`, and a definition that names the new parent first.
+4. *Should pizza baker role go under NFDIcore's agent role?* Yes: `agent role` is `role` and
+   `role of` some `agent`, exactly what `pizza baker role` said of itself, so a query for agent
+   roles now finds it. Accept the move, the definition, and the removal of the `role of` axiom it
+   now inherits.
+5. *Pizza baking only has participant some pizza, yet the pizza comes out of it: has output or
+   has specified output?* RO's `has output`: the output is not there when the process starts, and
+   `has output` is a kind of `has participant`, so nothing inferred today is lost. OBI's `has
+   specified output` would make every baking a planned process. *Reuse > Find terms in another
+   ontology...* on RO, `has output`, *Ask the assistant*; the BOT module that ODK cut for it was
+   912 axioms, so asked again, the assistant proposes MIREOT. In *Project > Project
+   configuration...* `ro` is `module_type: custom`; in `src/ontology/pizzabfo-odk.yaml` add
+   `mirror_type: no_mirror` to it, as the patterns have, and *Project > Update project files...*
+   writes the Makefile again. Accept the MIREOT card: a module of 13 axioms. Then `pizza baking`
+   *has output* some `pizza` replaces *has participant* some `pizza`, with a new definition.
+6. *Should the named pizzas get closure axioms?* No: the project keeps to OWL 2 EL for ELK, which
+   does not reason with `only` or `or`, and `cheesy pizza`, `meaty pizza` and `spicy pizza` are
+   defined by what a pizza has. Instead every named pizza gets a definition in one form, from its
+   own asserted toppings: "A named pizza that has a mozzarella topping and a tomato topping." The
+   assistant left one question for the domain: `quattro formaggi` has three cheeses.
+7. *What next?* runs the failing question: *Build...* → *Check quickly (keeps the imports as they
+   are)* stops at CQ5's test, which looked for `has participant` by name. *Ask the assistant* on
+   the result: the test is too literal. CQ5's test now also counts a narrower relation, such as
+   `has output` (`rdfs:subPropertyOf*`); the build passes, twelve checks.
+8. *Release...* → version `1.2.0`, version IRI `<ontbase>/<version>`, reasoner ELK:
+   `releases/1.2.0/CHANGES.md` lists `has output` added, eight terms redefined, `pizza base` and
+   `pizza baker role` moved. Commit and tag (`release(1.2.0)`, `v1.2.0`). Copy `pizzabfo.owl` to
+   `docs/pizzabfo.owl` and the release to `docs/pizzabfo/1.2.0`; *Documentation...* →
+   `docs/ontology`, with the WebVowl diagram; [`docs/cq/answers.md`](docs/cq/answers.md) asked
+   again of the release.
+
+The knowledge graph, version 1.2.0, for the ontology's version 1.2.0:
+
+1. In `kg/pizzabfo-kg.ttl` the version IRI `kg/1.2.0`, `owl:versionInfo "1.2.0"`, and the import
+   of `.../pizzabfo/1.2.0`, which [`kg/catalog-v001.xml`](kg/catalog-v001.xml) maps to
+   `releases/1.2.0/pizzabfo.owl`. *File → Open* it in its own window.
+2. *OntoBoard > Knowledge graph > Edit sheets*: the nine sheets, with an assistant column of their
+   own. *Check sheets...* first reported 49 names as meaning two things; the sheets name their rows
+   `kg:PB_...`, and the graph did not declare `kg:`. *Declare kg: as
+   https://ebrahimnorouzi.github.io/pizza-bfo/kg/* → nothing to report.
+3. On each sheet, *Ask the assistant for rows like this*: in `08_pizzas`, with the class hierarchy
+   as context, `order 4, a funghi` and `order 5, a hawaiian`; in `06_instants` four instants on
+   2026-11-02; in `07_intervals` two intervals; in `09_bakings` the bakings of orders 4 and 5. The
+   `Pizza` column of `09_bakings` now says `I RO:0002234` (has output) where it said `I
+   RO:0000057` (has participant). *Save*.
+4. *Knowledge graph > Build from sheets...* → *Add every sheet in its folder*. The graph already
+   holds 102 of the axioms the sheets make: *Take them as the sheets'*. 49 axioms are added, and
+   [`kg/pizzabfo-kg.ttl.ontoboard-built.json`](kg/pizzabfo-kg.ttl.ontoboard-built.json) records
+   what each sheet made, so that building a sheet again takes away what it no longer says.
+5. The first build's three `has participant` facts are left over. Asked, the assistant proposes
+   removing them: each follows from the baking's `has output` fact. Accept the three.
+6. *Reasoner → HermiT*: consistent; `order 2, a diavola` is a spicy pizza, diavola and hawaiian are
+   meaty, all five are cheesy, and every baking still has its pizza as a participant - inferred,
+   no longer asserted. *File → Save* (Protégé writes the Turtle in its own layout) and keep a copy
+   as [`kg/releases/1.2.0/`](kg/releases/1.2.0/).
+7. The questions in [`kg/cq/`](kg/cq/) follow `has output`, and CQ7 is asked for each day the graph
+   has; [`kg/cq/answers.md`](kg/cq/answers.md): five bakings, five pizzas over two days, one of
+   them spicy.
+
 ## Checking it
 
 *OntoBoard > Build and release > Build...* → `test`: ODK's own `test` - the reasoner, ODK's
 checks, the quality report, the OWL profile - and every question in `src/sparql/` asked of the
 ontology with its imports (each returns what breaks a rule, so an empty answer passes); all inside
-Protégé.
+Protégé. `test` first rebuilds the BOT module of BFO from its address; *Check quickly (keeps the
+imports as they are)* asks the same of the imports as they are.
 
 Every push runs the same `test` on GitHub, in ODK's own container (`.github/workflows/qc.yml`);
 on your machine, with Docker, `cd src/ontology && sh run.sh make test`.
@@ -174,5 +263,5 @@ through them in Protégé.
 
 ## Licence
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). BFO 2020, NFDIcore and the patterns keep
-their own IRIs and licences.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). BFO 2020, NFDIcore, RO and the patterns
+keep their own IRIs and licences.

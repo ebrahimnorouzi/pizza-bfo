@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl","name":"Pizza BFO Ontology", "headline":"Document describing the ontology https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl", "dateReleased":"Sun Nov 15 21:51:12 CET 2026", "version":"1.1.0", "license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl","name":"Pizza BFO Ontology", "headline":"Document describing the ontology https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl", "dateReleased":"Thu Dec 24 07:29:32 CET 2026", "version":"1.2.0", "license":"https://creativecommons.org/licenses/by/4.0/"}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -70,13 +70,13 @@ $(function(){
 
 <dl>
 <dt>This version:</dt>
-<dd><a href="https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.1.0">https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.1.0</a></dd>
+<dd><a href="https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.2.0">https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.2.0</a></dd>
 <dt>Revision:</dt>
-<dd>1.1.0</dd>
+<dd>1.2.0</dd>
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
-<dd> Pizza BFO Ontology. Revision: 1.1.0. Retrieved from: https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.1.0</dd>
+<dd> Pizza BFO Ontology. Revision: 1.2.0. Retrieved from: https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/1.2.0</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -434,6 +434,9 @@ This ontology has the following classes and properties.</span>
       <a href="#http://purl.obolibrary.org/obo/BFO_0000224" title="http://purl.obolibrary.org/obo/BFO_0000224">has last instant</a>
    </li>
    <li>
+      <a href="#http://purl.obolibrary.org/obo/RO_0002234" title="http://purl.obolibrary.org/obo/RO_0002234">has output</a>
+   </li>
+   <li>
       <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182"
          title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182">has parent organization</a>
    </li>
@@ -496,6 +499,11 @@ This ontology has the following classes and properties.</span>
       </a>
    </li>
    <li>
+      <a href="#http://purl.org/dc/terms/contributor" title="http://purl.org/dc/terms/contributor">
+         <span>contributor</span>
+      </a>
+   </li>
+   <li>
       <a href="#http://purl.org/dc/terms/created" title="http://purl.org/dc/terms/created">
          <span>created</span>
       </a>
@@ -533,6 +541,11 @@ This ontology has the following classes and properties.</span>
    <li>
       <a href="#http://purl.org/dc/elements/1.1/identifier" title="http://purl.org/dc/elements/1.1/identifier">
          <span>identifier</span>
+      </a>
+   </li>
+   <li>
+      <a href="#http://www.w3.org/2000/01/rdf-schema#label" title="http://www.w3.org/2000/01/rdf-schema#label">
+         <span>label</span>
       </a>
    </li>
    <li>
@@ -714,7 +727,7 @@ This section provides details for each class and property defined by Pizza BFO O
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001058" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001058">co spokesperson role</a> <sup class="type-c" title="class">c</sup>, <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000114" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000114">contact point role</a> <sup class="type-c" title="class">c</sup>, <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000118" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000118">contributor role</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001058" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001058">co spokesperson role</a> <sup class="type-c" title="class">c</sup>, <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000114" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000114">contact point role</a> <sup class="type-c" title="class">c</sup>, <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000118" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000118">contributor role</a> <sup class="type-c" title="class">c</sup>, <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035">pizza baker role</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -989,7 +1002,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>diavola<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022</p>
   <div class="comment">
-   <span class="markdown">A named pizza topped with mozzarella, tomato, spicy salami.</span>
+   <span class="markdown">A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1109,12 +1122,6 @@ This section provides details for each class and property defined by Pizza BFO O
    <dd>
     <a href="#http://purl.obolibrary.org/obo/BFO_0000040" title="http://purl.obolibrary.org/obo/BFO_0000040">material entity</a> <sup class="type-c" title="class">c</sup>
    </dd>
-   <dt>
-    has sub-classes
-   </dt>
-   <dd>
-    <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001">pizza base</a> <sup class="type-c" title="class">c</sup>
-   </dd>
   </dl>
  </div>
  <div class="entity" id="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001010">
@@ -1157,7 +1164,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>funghi<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024</p>
   <div class="comment">
-   <span class="markdown">A named pizza topped with mozzarella, tomato, mushroom.</span>
+   <span class="markdown">A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1255,7 +1262,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>hawaiian<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025</p>
   <div class="comment">
-   <span class="markdown">A named pizza topped with mozzarella, tomato, ham, pineapple.</span>
+   <span class="markdown">A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1515,7 +1522,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>margherita<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021</p>
   <div class="comment">
-   <span class="markdown">A named pizza topped with mozzarella, tomato.</span>
+   <span class="markdown">A named pizza that has a mozzarella topping and a tomato topping.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1718,7 +1725,7 @@ This section provides details for each class and property defined by Pizza BFO O
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000">pizza</a> <sup class="type-c" title="class">c</sup>, <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033">pizza oven</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000">pizza</a> <sup class="type-c" title="class">c</sup>, <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001">pizza base</a> <sup class="type-c" title="class">c</sup>, <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033">pizza oven</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1926,14 +1933,14 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>pizza baker role<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035</p>
   <div class="comment">
-   <span class="markdown">The role of an agent who bakes pizzas, realized in pizza baking.</span>
+   <span class="markdown">An agent role that is realized in pizza baking.</span>
   </div>
   <dl class="description">
    <dt>
     has super-classes
    </dt>
    <dd>
-    <a href="#http://purl.obolibrary.org/obo/BFO_0000023" title="http://purl.obolibrary.org/obo/BFO_0000023">role</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229">agent role</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -1941,7 +1948,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>pizza baking<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036</p>
   <div class="comment">
-   <span class="markdown">A process in which a pizza is baked in a pizza oven by an agent in the pizza baker role.</span>
+   <span class="markdown">A process in which an agent in the pizza baker role bakes dough and toppings in a pizza oven, and which has a pizza as its output.</span>
   </div>
   <dl class="description">
    <dt>
@@ -1956,14 +1963,14 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>pizza base<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001</p>
   <div class="comment">
-   <span class="markdown">The baked dough of a pizza that its toppings rest on, a part of the pizza.</span>
+   <span class="markdown">An object that is the baked dough of a pizza, on which its toppings rest, and that is part of the pizza.</span>
   </div>
   <dl class="description">
    <dt>
     has super-classes
    </dt>
    <dd>
-    <a href="#http://purl.obolibrary.org/obo/BFO_0000024" title="http://purl.obolibrary.org/obo/BFO_0000024">fiat object part</a> <sup class="type-c" title="class">c</sup>
+    <a href="#http://purl.obolibrary.org/obo/BFO_0000030" title="http://purl.obolibrary.org/obo/BFO_0000030">object</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has sub-classes
@@ -2257,7 +2264,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <h3>quattro formaggi<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023</p>
   <div class="comment">
-   <span class="markdown">A named pizza topped with mozzarella, parmesan, gorgonzola, tomato.</span>
+   <span class="markdown">A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping and a tomato topping.</span>
   </div>
   <dl class="description">
    <dt>
@@ -2397,7 +2404,7 @@ This section provides details for each class and property defined by Pizza BFO O
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035" title="https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035">pizza baker role</a> <sup class="type-c" title="class">c</sup>, <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000228" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000228">service product role</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000228" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000228">service product role</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in range of
@@ -2928,6 +2935,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <li><a href="#http://purl.obolibrary.org/obo/BFO_0000222" title="http://purl.obolibrary.org/obo/BFO_0000222">has first instant</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/BFO_0000185" title="http://purl.obolibrary.org/obo/BFO_0000185">has history</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/BFO_0000224" title="http://purl.obolibrary.org/obo/BFO_0000224">has last instant</a></li>
+  <li><a href="#http://purl.obolibrary.org/obo/RO_0002234" title="http://purl.obolibrary.org/obo/RO_0002234">has output</a></li>
   <li><a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182">has parent organization</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/RO_0000057" title="http://purl.obolibrary.org/obo/RO_0000057">has participant</a></li>
   <li><a href="#http://purl.obolibrary.org/obo/BFO_0000054" title="http://purl.obolibrary.org/obo/BFO_0000054">has realization</a></li>
@@ -3288,6 +3296,20 @@ This section provides details for each class and property defined by Pizza BFO O
    </dl>
   </div>
  </div>
+ <div class="entity" id="http://purl.obolibrary.org/obo/RO_0002234">
+  <h3>has output<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.obolibrary.org/obo/RO_0002234</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="#http://purl.obolibrary.org/obo/RO_0000057" title="http://purl.obolibrary.org/obo/RO_0000057">has participant</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182">
   <h3>has parent organization<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182</p>
@@ -3333,6 +3355,18 @@ This section provides details for each class and property defined by Pizza BFO O
   </dl>
   <div class="description">
    <dl>
+    <dt>
+     has super-properties
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2002/07/owl#topObjectProperty" target="_blank" title="http://www.w3.org/2002/07/owl#topObjectProperty">top Object Property</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>
+     has sub-properties
+    </dt>
+    <dd>
+     <a href="#http://purl.obolibrary.org/obo/RO_0002234" title="http://purl.obolibrary.org/obo/RO_0002234">has output</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
     <dt>
      has domain
     </dt>
@@ -3814,6 +3848,7 @@ This section provides details for each class and property defined by Pizza BFO O
  <h3 id="annotationproperties" class="list">Annotation Properties</h3>
  <ul class="hlist">
   <li><a href="#http://www.w3.org/2004/02/skos/core#altLabel" title="http://www.w3.org/2004/02/skos/core#altLabel"> <span>alt Label</span> </a></li>
+  <li><a href="#http://purl.org/dc/terms/contributor" title="http://purl.org/dc/terms/contributor"> <span>contributor</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/created" title="http://purl.org/dc/terms/created"> <span>created</span> </a></li>
   <li><a href="#http://www.w3.org/2004/02/skos/core#definition" title="http://www.w3.org/2004/02/skos/core#definition"> <span>definition</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/description" title="http://purl.org/dc/terms/description"> <span>description</span> </a></li>
@@ -3822,6 +3857,7 @@ This section provides details for each class and property defined by Pizza BFO O
   <li><a href="#http://purl.obolibrary.org/obo/IAO_0000115" title="http://purl.obolibrary.org/obo/IAO_0000115"> <span>I A O 0000115</span> </a></li>
   <li><a href="#http://purl.obolibrary.org/obo/IAO_0000116" title="http://purl.obolibrary.org/obo/IAO_0000116"> <span>I A O 0000116</span> </a></li>
   <li><a href="#http://purl.org/dc/elements/1.1/identifier" title="http://purl.org/dc/elements/1.1/identifier"> <span>identifier</span> </a></li>
+  <li><a href="#http://www.w3.org/2000/01/rdf-schema#label" title="http://www.w3.org/2000/01/rdf-schema#label"> <span>label</span> </a></li>
   <li><a href="#http://purl.org/dc/terms/license" title="http://purl.org/dc/terms/license"> <span>license</span> </a></li>
   <li><a href="#https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0010015" title="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0010015"> <span>N F D I 0010015</span> </a></li>
   <li><a href="#http://www.w3.org/2004/02/skos/core#prefLabel" title="http://www.w3.org/2004/02/skos/core#prefLabel"> <span>pref Label</span> </a></li>
@@ -3833,6 +3869,10 @@ This section provides details for each class and property defined by Pizza BFO O
  <div class="entity" id="http://www.w3.org/2004/02/skos/core#altLabel">
   <h3>alt Label<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.w3.org/2004/02/skos/core#altLabel</p>
+ </div>
+ <div class="entity" id="http://purl.org/dc/terms/contributor">
+  <h3>contributor<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/contributor</p>
  </div>
  <div class="entity" id="http://purl.org/dc/terms/created">
   <h3>created<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
@@ -3865,6 +3905,10 @@ This section provides details for each class and property defined by Pizza BFO O
  <div class="entity" id="http://purl.org/dc/elements/1.1/identifier">
   <h3>identifier<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/elements/1.1/identifier</p>
+ </div>
+ <div class="entity" id="http://www.w3.org/2000/01/rdf-schema#label">
+  <h3>label<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/2000/01/rdf-schema#label</p>
  </div>
  <div class="entity" id="http://purl.org/dc/terms/license">
   <h3>license<sup class="type-ap" title="annotation property">ap</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#annotationproperties">Annotation Property ToC</a> </span></h3>

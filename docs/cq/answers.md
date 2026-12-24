@@ -1,6 +1,6 @@
 # Competency questions, answered
 
-Each query in this folder run against the released `pizzabfo.owl` (reasoned with ELK), with OntoBoard > ROBOT > SPARQL... Regenerated on every release.
+Each query in this folder run against the released `pizzabfo.owl` (1.2.0, reasoned with ELK), with OntoBoard 1.160.0's *OntoBoard > Check and test > SPARQL...* Regenerated on every release.
 
 ## CQ1: What parts does a pizza have - its base and its toppings?
 
@@ -64,7 +64,7 @@ Each query in this folder run against the released `pizzabfo.owl` (reasoned with
 
 | relation | what |
 |---|---|
-| has participant | pizza |
+| has output | pizza |
 | occupies temporal region | one-dimensional temporal region |
 | occurs in | pizza oven |
 | realizes | pizza baker role |
