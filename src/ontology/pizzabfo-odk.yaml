@@ -35,6 +35,9 @@ import_group:
     - id: nfdi-temporal-region
       module_type: custom
       mirror_type: no_mirror
+    - id: ro
+      module_type: custom
+      mirror_type: no_mirror
 robot_report:
   use_labels: TRUE
   fail_on: ERROR

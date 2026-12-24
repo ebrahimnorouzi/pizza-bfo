@@ -20,6 +20,7 @@ Import(<https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/nfdi-organiz
 Import(<https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/nfdi-process-role-realization_import.owl>)
 Import(<https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/nfdi-role-borne-by-agent_import.owl>)
 Import(<https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/nfdi-temporal-region_import.owl>)
+Import(<https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/ro_import.owl>)
 Annotation(dcterms:description "A pizza ontology aligned to BFO 2020 - the BFO that NFDIcore 3.0.5 builds on - and made from BFO and NFDIcore design patterns. It holds no individuals: its instance data is a separate knowledge graph built from ROBOT templates."@en)
 Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0/>)
 Annotation(dcterms:title "Pizza BFO Ontology"@en)
@@ -63,9 +64,11 @@ Declaration(Class(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036>)
 Declaration(ObjectProperty(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001003>))
 Declaration(ObjectProperty(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004>))
 Declaration(AnnotationProperty(obo:IAO_0000115))
+Declaration(AnnotationProperty(dcterms:contributor))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
+Declaration(Datatype(xsd:date))
 
 ############################
 #   Object Properties
@@ -102,9 +105,9 @@ SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000> ObjectS
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> (pizza base)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> "The baked dough of a pizza that its toppings rest on, a part of the pizza."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> "An object that is the baked dough of a pizza, on which its toppings rest, and that is part of the pizza."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> "pizza base"@en)
-SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> obo:BFO_0000024)
+SubClassOf(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> obo:BFO_0000030)
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002> (pizza topping)
 
@@ -212,7 +215,7 @@ SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020> <https:
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> (margherita)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> "A named pizza topped with mozzarella, tomato."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> "A named pizza that has a mozzarella topping and a tomato topping."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> "margherita"@en)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020>)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> ObjectSomeValuesFrom(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011>))
@@ -220,7 +223,7 @@ SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> ObjectS
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> (diavola)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> "A named pizza topped with mozzarella, tomato, spicy salami."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> "A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> "diavola"@en)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020>)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> ObjectSomeValuesFrom(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011>))
@@ -229,7 +232,7 @@ SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> ObjectS
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> (quattro formaggi)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> "A named pizza topped with mozzarella, parmesan, gorgonzola, tomato."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> "A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping and a tomato topping."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> "quattro formaggi"@en)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020>)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> ObjectSomeValuesFrom(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011>))
@@ -239,7 +242,7 @@ SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> ObjectS
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> (funghi)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> "A named pizza topped with mozzarella, tomato, mushroom."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> "A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> "funghi"@en)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020>)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> ObjectSomeValuesFrom(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011>))
@@ -248,7 +251,7 @@ SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> ObjectS
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025> (hawaiian)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025> "A named pizza topped with mozzarella, tomato, ham, pineapple."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025> "A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025> "hawaiian"@en)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020>)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025> ObjectSomeValuesFrom(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011>))
@@ -314,20 +317,19 @@ SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001034> ObjectS
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> (pizza baker role)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> "The role of an agent who bakes pizzas, realized in pizza baking."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> "An agent role that is realized in pizza baking."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> "pizza baker role"@en)
-SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> obo:BFO_0000023)
-SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> ObjectSomeValuesFrom(obo:RO_0000081 ontology:NFDI_0000102))
+SubClassOf(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> ontology:NFDI_0000229)
 
 # Class: <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> (pizza baking)
 
-AnnotationAssertion(obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> "A process in which a pizza is baked in a pizza oven by an agent in the pizza baker role."@en)
+AnnotationAssertion(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") obo:IAO_0000115 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> "A process in which an agent in the pizza baker role bakes dough and toppings in a pizza oven, and which has a pizza as its output."@en)
 AnnotationAssertion(rdfs:label <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> "pizza baking"@en)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> obo:BFO_0000015)
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ObjectSomeValuesFrom(obo:BFO_0000055 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035>))
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ObjectSomeValuesFrom(obo:BFO_0000066 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033>))
 SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ObjectSomeValuesFrom(obo:BFO_0000199 obo:BFO_0000038))
-SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ObjectSomeValuesFrom(obo:RO_0000057 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000>))
+SubClassOf(Annotation(dcterms:contributor "OntoBoard assistant (anthropic claude-opus-5-5)") <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ObjectSomeValuesFrom(obo:RO_0002234 <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000>))
 
 
 )

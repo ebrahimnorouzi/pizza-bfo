@@ -1,0 +1,149 @@
+turn	asked	model	question	context	kind	term	iri	was	now	why	reasoner	problem	decision	decided	together	edited	adds	removes	prompt
+1	2026-12-24T05:28:54+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	Project state	Run a step	Turn your questions into tests			Write a test from a question...	Seven competency questions have no test yet, so Build cannot tell whether the ontology answers them.			not decided						what-next@244bd60f
+2	2026-12-24T05:31:22+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	Project state	Run a step	Turn your questions into tests			Write a test from a question...	Two competency questions still have no test, so Build cannot tell whether the ontology answers them.			not decided						what-next@244bd60f
+3	2026-12-24T05:32:05+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	"Project state
+pizza baking
+pizza baker role
+realizes"	Write a test	Which role does a baker realize in a baking?			src/sparql/which_role_does_a_baker_realize_in_a_baking.rq	The competency question asks which role a baking realizes. This test checks that every kind of pizza baking realizes some pizza baker role.			accepted	2026-12-24T05:32:29+01:00					what-next@244bd60f
+3	2026-12-24T05:32:05+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	"Project state
+pizza baking
+pizza baker role
+realizes"	Run a step	Turn your questions into tests			Write a test from a question...	Two competency questions still have no test, so Build cannot tell whether the ontology answers them.			not decided						what-next@244bd60f
+4	2026-12-24T05:39:00+01:00	anthropic claude-opus-5-5	Is pizza base under the right BFO 2020 class? Today it is a fiat object part. Check it against BFO 2020's own elucidations, say which class it belongs under and why, and if it should move, propose the change.	"Project state
+pizza base
+fiat object part
+object
+class hierarchy"	Replace an axiom			'pizza base' SubClassOf 'fiat object part'	'pizza base' SubClassOf object	A pizza base is separated from the toppings by a physical boundary, not a fiat surface. It is a causally unified, maximal piece of baked dough, which is BFO 2020's elucidation of object.	HermiT (Protégé has no reasoner selected), on a copy with this change: the ontology stays consistent, and no class becomes unsatisfiable.		accepted	2026-12-24T05:40:30+01:00			SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> <http://purl.obolibrary.org/obo/BFO_0000030>)	SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> <http://purl.obolibrary.org/obo/BFO_0000024>)	
+4	2026-12-24T05:39:00+01:00	anthropic claude-opus-5-5	Is pizza base under the right BFO 2020 class? Today it is a fiat object part. Check it against BFO 2020's own elucidations, say which class it belongs under and why, and if it should move, propose the change.	"Project state
+pizza base
+fiat object part
+object
+class hierarchy"	Set the definition	pizza base	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001	The baked dough of a pizza that its toppings rest on, a part of the pizza.	An object that is the baked dough of a pizza, on which its toppings rest, and that is part of the pizza.	The definition should follow genus-differentia form with the new parent, object, as the genus.			accepted	2026-12-24T05:40:25+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001> ""An object that is the baked dough of a pizza, on which its toppings rest, and that is part of the pizza.""@en)"		
+5	2026-12-24T05:43:52+01:00	anthropic claude-opus-5-5	pizza baker role is a BFO role, and the role of some agent. NFDIcore, which this project imports for its patterns, has agent role for exactly that. Should pizza baker role go under agent role instead of role? Say what changes for the reasoner and for someone reading it, and propose the change if you recommend it.	"pizza baker role
+agent role
+role
+role of
+pizza baking
+class hierarchy"	Replace an axiom			'pizza baker role' SubClassOf role	'pizza baker role' SubClassOf 'agent role'	A pizza baker role is a role of an agent, which is what NFDIcore's agent role captures. This makes the pattern explicit and lets queries for agent roles find it.	HermiT (Protégé has no reasoner selected), on a copy with this change: the ontology stays consistent, and no class becomes unsatisfiable.		accepted	2026-12-24T05:45:25+01:00			SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229>)	SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> <http://purl.obolibrary.org/obo/BFO_0000023>)	
+5	2026-12-24T05:43:52+01:00	anthropic claude-opus-5-5	pizza baker role is a BFO role, and the role of some agent. NFDIcore, which this project imports for its patterns, has agent role for exactly that. Should pizza baker role go under agent role instead of role? Say what changes for the reasoner and for someone reading it, and propose the change if you recommend it.	"pizza baker role
+agent role
+role
+role of
+pizza baking
+class hierarchy"	Set the definition	pizza baker role	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035	The role of an agent who bakes pizzas, realized in pizza baking.	An agent role that is realized in pizza baking.	The definition follows genus-differentia form with the new parent, agent role, as the genus.			accepted	2026-12-24T05:45:21+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> ""An agent role that is realized in pizza baking.""@en)"		
+5	2026-12-24T05:43:52+01:00	anthropic claude-opus-5-5	pizza baker role is a BFO role, and the role of some agent. NFDIcore, which this project imports for its patterns, has agent role for exactly that. Should pizza baker role go under agent role instead of role? Say what changes for the reasoner and for someone reading it, and propose the change if you recommend it.	"pizza baker role
+agent role
+role
+role of
+pizza baking
+class hierarchy"	Remove an axiom			'pizza baker role' SubClassOf 'role of' some agent		Once pizza baker role is under agent role, this restriction is inherited, so stating it again adds nothing.	HermiT (Protégé has no reasoner selected), on a copy with this change: nothing changes; the ontology was consistent and every class satisfiable.		accepted	2026-12-24T05:45:17+01:00				SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000081> <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102>))	
+7	2026-12-24T05:50:34+01:00	anthropic claude-opus-5-5	"Which of the terms OntoBoard found could this ontology reuse, rather than adding terms of its own? They come in ""Terms to reuse"", each with its IRI, where it was found and its definition where it has one; the ontology's own classes are in its class hierarchy. Choose among them only, and never name a term that is not listed. For each that means what the ontology needs, propose a reuse block with its IRI and the method that brings what the ontology needs, and say why it fits, from its definition and the classes it would sit among. Terms the project imports already are used as they are: say so, with no import. ""Terms to reuse"" holds this question's terms only: an earlier answer in this conversation chose among the terms of its own question, and a term imported since came in by a card accepted there, so leave that answer as it stands. If none fits, say so plainly, and say what to look for instead."	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse"	Reuse a term	has output	http://purl.obolibrary.org/obo/RO_0002234		http://purl.obolibrary.org/obo/ro.owl, BOT	RO's has output means a participant present at the end of a process and not at its start, which is how a pizza relates to pizza baking. As a sub-property of the has participant the ontology already uses, it keeps the current inferences.			accepted	2026-12-24T05:54:30+01:00			Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002234>))		suggest-reuse@4922c940
+8	2026-12-24T06:10:39+01:00	anthropic claude-opus-5-5	The BOT import of has output wrote ro_import.owl with 912 axioms: 122 object properties, 18 classes, 19 SWRL rules, 28 inverse-property axioms, and 37 assertions about ENVO individuals. ODK's recipe cut it for the 63 terms the edit file already uses as well as has output, with individuals included. This project must stay in OWL 2 EL for ELK and has no individuals. What should the import of has output be instead?	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse"	Reuse a term	has output	http://purl.obolibrary.org/obo/RO_0002234		http://purl.obolibrary.org/obo/ro.owl, MIREOT	The project needs only has output and its place under has participant. The BOT module brought SWRL rules, inverse axioms and individuals, which break OWL 2 EL for ELK and which a project without individuals has no use for.			accepted	2026-12-24T06:12:01+01:00			Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002234>))		
+9	2026-12-24T06:15:31+01:00	anthropic claude-opus-5-5	Accepting your MIREOT card cut the module by MIREOT, but Import terms then ran ODK's refresh with the kind ro was declared with, slme BOT, and the 912-axiom module came back. I have now declared ro as custom in the project configuration, so ODK's refresh leaves it alone. Please give me the MIREOT card for has output again.	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse"	Reuse a term	has output	http://purl.obolibrary.org/obo/RO_0002234		http://purl.obolibrary.org/obo/ro.owl, MIREOT	The project needs only has output and its place under has participant. A MIREOT import brings exactly that, with no SWRL rules, inverse axioms or individuals, so the project stays in OWL 2 EL for ELK.			accepted	2026-12-24T06:16:17+01:00			Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002234>))		
+10	2026-12-24T06:17:09+01:00	anthropic claude-opus-5-5	The import is in place: ro_import.owl now holds only has output under has participant, 13 axioms. Please propose the change on pizza baking.	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse"	Replace an axiom			'pizza baking' SubClassOf 'has participant' some pizza	'pizza baking' SubClassOf 'has output' some pizza	The pizza comes out of the baking and does not exist as a pizza before it. has output says that, and as a sub-property of has participant it keeps the current inferences.	HermiT (Protégé has no reasoner selected), on a copy with this change: the ontology stays consistent, and no class becomes unsatisfiable.		accepted	2026-12-24T06:17:50+01:00			SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002234> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000>))	SubClassOf(<https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000057> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000>))	
+10	2026-12-24T06:17:09+01:00	anthropic claude-opus-5-5	The import is in place: ro_import.owl now holds only has output under has participant, 13 axioms. Please propose the change on pizza baking.	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse"	Set the definition	pizza baking	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036	A process in which a pizza is baked in a pizza oven by an agent in the pizza baker role.	A process in which an agent in the pizza baker role bakes dough and toppings in a pizza oven, and which has a pizza as its output.	The definition should state that the pizza is produced by the baking, as the new axiom does.			accepted	2026-12-24T06:17:39+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036> ""A process in which an agent in the pizza baker role bakes dough and toppings in a pizza oven, and which has a pizza as its output.""@en)"		
+12	2026-12-24T06:20:11+01:00	anthropic claude-opus-5-5	Should the named pizzas get closure axioms, so that for example a margherita pizza has only tomato and mozzarella toppings and nothing else?	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse
+margherita
+cheesy pizza
+meaty pizza
+spicy pizza"	Set the definition	margherita	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021	A named pizza topped with mozzarella, tomato.	A named pizza that has a mozzarella topping and a tomato topping.	The current wording lists the toppings without a conjunction. This states the two asserted toppings plainly, without implying they are the only ones.			accepted	2026-12-24T06:20:54+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021> ""A named pizza that has a mozzarella topping and a tomato topping.""@en)"		
+14	2026-12-24T06:21:27+01:00	anthropic claude-opus-5-5	Accepted. Please word the definitions of the other four named pizzas the same way, each from its own asserted toppings.	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse
+margherita
+cheesy pizza
+meaty pizza
+spicy pizza
+diavola
+funghi
+hawaiian
+quattro formaggi"	Set the definition	diavola	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022	A named pizza topped with mozzarella, tomato, spicy salami.	A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.	States the three asserted toppings plainly, in the same form as margherita, without implying they are the only ones.			accepted	2026-12-24T06:22:34+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022> ""A named pizza that has a mozzarella topping, a tomato topping and a spicy salami topping.""@en)"		
+14	2026-12-24T06:21:27+01:00	anthropic claude-opus-5-5	Accepted. Please word the definitions of the other four named pizzas the same way, each from its own asserted toppings.	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse
+margherita
+cheesy pizza
+meaty pizza
+spicy pizza
+diavola
+funghi
+hawaiian
+quattro formaggi"	Set the definition	funghi	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024	A named pizza topped with mozzarella, tomato, mushroom.	A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.	States the three asserted toppings plainly, in the same form as margherita, without implying they are the only ones.			accepted	2026-12-24T06:22:23+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024> ""A named pizza that has a mozzarella topping, a tomato topping and a mushroom topping.""@en)"		
+14	2026-12-24T06:21:27+01:00	anthropic claude-opus-5-5	Accepted. Please word the definitions of the other four named pizzas the same way, each from its own asserted toppings.	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse
+margherita
+cheesy pizza
+meaty pizza
+spicy pizza
+diavola
+funghi
+hawaiian
+quattro formaggi"	Set the definition	hawaiian	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025	A named pizza topped with mozzarella, tomato, ham, pineapple.	A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.	States the four asserted toppings plainly, in the same form as margherita, without implying they are the only ones.			accepted	2026-12-24T06:22:11+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025> ""A named pizza that has a mozzarella topping, a tomato topping, a ham topping and a pineapple topping.""@en)"		
+14	2026-12-24T06:21:27+01:00	anthropic claude-opus-5-5	Accepted. Please word the definitions of the other four named pizzas the same way, each from its own asserted toppings.	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+Terms to reuse
+margherita
+cheesy pizza
+meaty pizza
+spicy pizza
+diavola
+funghi
+hawaiian
+quattro formaggi"	Set the definition	quattro formaggi	https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023	A named pizza topped with mozzarella, parmesan, gorgonzola, tomato.	A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping and a tomato topping.	States the four asserted toppings plainly, in the same form as margherita, without implying they are the only ones.			accepted	2026-12-24T06:22:02+01:00			"AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023> ""A named pizza that has a mozzarella topping, a parmesan topping, a gorgonzola topping and a tomato topping.""@en)"		
+15	2026-12-24T06:26:34+01:00	anthropic claude-opus-5-5	"What comes next in this project? OntoBoard worked out the project's state and its one next step; they come with this question as ""Project state"". Do not decide the step again, and do not suggest another. The state is worked out again at each ask: if it differs from what an earlier answer said, the project changed in between, so say what it is now, and never call an earlier answer a mistake. Say in plain language, in two or three sentences, what the step is and why it comes now. If the step has a button, end with one run block for it: action: run, step: its id as ""Project state"" gives it, and a reason. If the step is to define terms, also propose a definition for the first term listed only, in a set block; the next term comes at the next What next?. If questions have no test, you may propose a test for one in an add-test block. If you would propose a test but a term it needs is not in what you can see, do not guess its name: name the terms in a need block, as the fixed rules show, so that the person can add them and ask again. If the last Build failed, say what in its transcript to look at first."	"pizza baking
+has participant
+pizza
+process
+class hierarchy
+margherita
+cheesy pizza
+meaty pizza
+spicy pizza
+diavola
+funghi
+hawaiian
+quattro formaggi
+Project state"	Run a step	Answer the questions			Build...	pizza baking now models the baker role, the oven, the period and the pizza as output, and no Build has run since. Build's tests will show whether the competency question is answered or what still breaks it.			not decided						what-next@244bd60f

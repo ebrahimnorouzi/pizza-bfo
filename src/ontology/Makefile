@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                4f25fbda9d511de42537a578548e157d8502d29dc51b6720a866f785631910df
+CONFIG_HASH=                a3d26506c742574f825658efe2cf4726da11d2850787ac22f88cfb595fec387f
 
 
 # ----------------------------------------
@@ -188,7 +188,7 @@ all_main: $(MAIN_FILES)
 # ----------------------------------------
 
 
-IMPORTS =  bfo bfo_process_site_and_history bfo_specific_dependence_and_inherence nfdi-organization-identified-located nfdi-process-role-realization nfdi-role-borne-by-agent nfdi-temporal-region
+IMPORTS =  bfo bfo_process_site_and_history bfo_specific_dependence_and_inherence nfdi-organization-identified-located nfdi-process-role-realization nfdi-role-borne-by-agent nfdi-temporal-region ro
 
 IMPORT_ROOTS = $(patsubst %, $(IMPORTDIR)/%_import, $(IMPORTS))
 IMPORT_OWL_FILES = $(foreach n,$(IMPORT_ROOTS), $(n).owl)
@@ -450,6 +450,12 @@ $(IMPORTDIR)/nfdi-temporal-region_import.owl:
 	@echo "       This rule needs to be overwritten in pizzabfo.Makefile!"
 	@false
 
+## Module for ontology: ro (custom)
+$(IMPORTDIR)/ro_import.owl: 
+	@echo "ERROR: You have configured ro as a custom module;"
+	@echo "       This rule needs to be overwritten in pizzabfo.Makefile!"
+	@false
+
 endif # IMP=true
 
 .PHONY: refresh-imports
@@ -511,6 +517,10 @@ mirror-bfo: | $(TMPDIR)
 
 
 ## ONTOLOGY: nfdi-temporal-region
+## You have configured your default mirror type to no_mirror.
+
+
+## ONTOLOGY: ro
 ## You have configured your default mirror type to no_mirror.
 
 

@@ -8,5 +8,6 @@
     <uri name="https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/nfdi-process-role-realization_import.owl" uri="imports/nfdi-process-role-realization_import.owl" />
     <uri name="https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/nfdi-role-borne-by-agent_import.owl" uri="imports/nfdi-role-borne-by-agent_import.owl" />
     <uri name="https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/nfdi-temporal-region_import.owl" uri="imports/nfdi-temporal-region_import.owl" />
+    <uri name="https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo/imports/ro_import.owl" uri="imports/ro_import.owl" />
   </group>
 </catalog>

@@ -1,4 +1,6 @@
 # CQ5: pizza baking must say what it bakes, which role it realizes, where and when it occurs
+# What it bakes may be said by a narrower relation than has participant, such as has output
+# (since 1.2.0): a property counts when it is the one named, or a sub-property of it.
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 SELECT ?missing WHERE {
@@ -6,6 +8,7 @@ SELECT ?missing WHERE {
   VALUES ?missing { "has participant"@en "realizes"@en "occurs in"@en "occupies temporal region"@en }
   FILTER NOT EXISTS {
     ?baking rdfs:subClassOf [ owl:onProperty ?p ; owl:someValuesFrom ?filler ] .
-    ?p rdfs:label ?missing .
+    ?p rdfs:subPropertyOf* ?named .
+    ?named rdfs:label ?missing .
   }
 }

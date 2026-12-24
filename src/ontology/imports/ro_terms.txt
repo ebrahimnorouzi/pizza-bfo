@@ -1,0 +1,6 @@
+# Terms extracted into ro_import.owl
+# Source: http://purl.obolibrary.org/obo/ro.owl
+# Repository: https://github.com/oborel/obo-relations
+# One term per line. This file is what makes the module rebuildable:
+# edit it and re-run the import to change what the module contains.
+http://purl.obolibrary.org/obo/RO_0002234 # has output

@@ -1,0 +1,597 @@
+{
+  "version" : 1,
+  "ontologyIri" : "https://ebrahimnorouzi.github.io/pizza-bfo/pizzabfo.owl",
+  "onCanvas" : [ "http://purl.obolibrary.org/obo/BFO_0000015", "http://purl.obolibrary.org/obo/BFO_0000019", "http://purl.obolibrary.org/obo/BFO_0000030", "http://purl.obolibrary.org/obo/BFO_0000038", "http://purl.obolibrary.org/obo/BFO_0000040", "http://purl.obolibrary.org/obo/BFO_0000055", "http://purl.obolibrary.org/obo/BFO_0000066", "http://purl.obolibrary.org/obo/BFO_0000178", "http://purl.obolibrary.org/obo/BFO_0000196", "http://purl.obolibrary.org/obo/BFO_0000199", "http://purl.obolibrary.org/obo/OBI_0000245", "http://purl.obolibrary.org/obo/RO_0000057", "http://purl.obolibrary.org/obo/RO_0001025", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001003", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001004", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001005", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001006", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001008", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001009", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001010", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001012", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001013", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001014", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001015", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001017", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001018", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001019", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001026", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001027", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001028", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001029", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001030", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001031", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001032", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001034", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035", "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000106", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229", "http://purl.obolibrary.org/obo/BFO_0000001", "http://purl.obolibrary.org/obo/BFO_0000002", "http://purl.obolibrary.org/obo/BFO_0000003", "http://purl.obolibrary.org/obo/BFO_0000004", "http://purl.obolibrary.org/obo/BFO_0000006", "http://purl.obolibrary.org/obo/BFO_0000008", "http://purl.obolibrary.org/obo/BFO_0000016", "http://purl.obolibrary.org/obo/BFO_0000017", "http://purl.obolibrary.org/obo/BFO_0000020", "http://purl.obolibrary.org/obo/BFO_0000023", "http://purl.obolibrary.org/obo/BFO_0000024", "http://purl.obolibrary.org/obo/BFO_0000027", "http://purl.obolibrary.org/obo/BFO_0000029", "http://purl.obolibrary.org/obo/BFO_0000031", "http://purl.obolibrary.org/obo/BFO_0000034", "http://purl.obolibrary.org/obo/BFO_0000035", "http://purl.obolibrary.org/obo/BFO_0000054", "http://purl.obolibrary.org/obo/BFO_0000121", "http://purl.obolibrary.org/obo/BFO_0000141", "http://purl.obolibrary.org/obo/BFO_0000145", "http://purl.obolibrary.org/obo/BFO_0000148", "http://purl.obolibrary.org/obo/BFO_0000176", "http://purl.obolibrary.org/obo/BFO_0000182", "http://purl.obolibrary.org/obo/BFO_0000183", "http://purl.obolibrary.org/obo/BFO_0000184", "http://purl.obolibrary.org/obo/BFO_0000185", "http://purl.obolibrary.org/obo/BFO_0000194", "http://purl.obolibrary.org/obo/BFO_0000195", "http://purl.obolibrary.org/obo/BFO_0000197", "http://purl.obolibrary.org/obo/BFO_0000203", "http://purl.obolibrary.org/obo/BFO_0000222", "http://purl.obolibrary.org/obo/BFO_0000224", "http://purl.obolibrary.org/obo/IAO_0000030", "http://purl.obolibrary.org/obo/IAO_0000235", "http://purl.obolibrary.org/obo/IAO_0000300", "http://purl.obolibrary.org/obo/IAO_0000303", "http://purl.obolibrary.org/obo/IAO_0000429", "http://purl.obolibrary.org/obo/IAO_0000444", "http://purl.obolibrary.org/obo/IAO_0000578", "http://purl.obolibrary.org/obo/IAO_0020000", "http://purl.obolibrary.org/obo/RO_0000059", "http://purl.obolibrary.org/obo/RO_0000081", "http://purl.obolibrary.org/obo/RO_0000087", "http://purl.obolibrary.org/obo/RO_0002234", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000005", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000114", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000118", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000119", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000182", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000193", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000228", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001006", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001007", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001013", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001041", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001042", "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001058", "http://www.w3.org/2002/07/owl#topObjectProperty" ],
+  "nodes" : {
+    "http://purl.obolibrary.org/obo/BFO_0000001" : {
+      "x" : 100.0,
+      "y" : 140.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000002" : {
+      "x" : 140.0,
+      "y" : 240.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000004" : {
+      "x" : 1120.0,
+      "y" : 340.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000006" : {
+      "x" : 1200.0,
+      "y" : 900.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000029" : {
+      "x" : 1200.0,
+      "y" : 540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000031" : {
+      "x" : 180.0,
+      "y" : 340.0,
+      "w" : 300.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000141" : {
+      "x" : 1160.0,
+      "y" : 440.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/IAO_0000030" : {
+      "x" : 220.0,
+      "y" : 440.0,
+      "w" : 240.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/IAO_0000300" : {
+      "x" : 720.0,
+      "y" : 540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/IAO_0000303" : {
+      "x" : 760.0,
+      "y" : 640.0,
+      "w" : 240.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/IAO_0000578" : {
+      "x" : 300.0,
+      "y" : 640.0,
+      "w" : 260.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/IAO_0020000" : {
+      "x" : 260.0,
+      "y" : 540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/OBI_0000245" : {
+      "x" : 1660.0,
+      "y" : 540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000005" : {
+      "x" : 1240.0,
+      "y" : 640.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102" : {
+      "x" : 1620.0,
+      "y" : 440.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000106" : {
+      "x" : 1280.0,
+      "y" : 740.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000119" : {
+      "x" : 1280.0,
+      "y" : 820.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001013" : {
+      "x" : 340.0,
+      "y" : 740.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001041" : {
+      "x" : 300.0,
+      "y" : 820.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001042" : {
+      "x" : 340.0,
+      "y" : 920.0,
+      "w" : 260.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001034" : {
+      "x" : 1700.0,
+      "y" : 640.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000003" : {
+      "x" : 2020.0,
+      "y" : 220.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000008" : {
+      "x" : 2060.0,
+      "y" : 660.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000015" : {
+      "x" : 2060.0,
+      "y" : 320.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000017" : {
+      "x" : 2440.0,
+      "y" : 320.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000020" : {
+      "x" : 2400.0,
+      "y" : 220.0,
+      "w" : 300.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000023" : {
+      "x" : 2480.0,
+      "y" : 420.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000035" : {
+      "x" : 2060.0,
+      "y" : 580.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/IAO_0000444" : {
+      "x" : 2100.0,
+      "y" : 500.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000114" : {
+      "x" : 2560.0,
+      "y" : 700.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000118" : {
+      "x" : 2560.0,
+      "y" : 780.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000193" : {
+      "x" : 2560.0,
+      "y" : 940.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000228" : {
+      "x" : 2900.0,
+      "y" : 520.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229" : {
+      "x" : 2520.0,
+      "y" : 520.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001058" : {
+      "x" : 2560.0,
+      "y" : 620.0,
+      "w" : 220.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001035" : {
+      "x" : 2560.0,
+      "y" : 860.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001036" : {
+      "x" : 2100.0,
+      "y" : 420.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000040" : {
+      "x" : 100.0,
+      "y" : 1260.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000182" : {
+      "x" : 100.0,
+      "y" : 1180.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000024" : {
+      "x" : 140.0,
+      "y" : 1360.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000027" : {
+      "x" : 1220.0,
+      "y" : 1360.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000030" : {
+      "x" : 140.0,
+      "y" : 1440.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001000" : {
+      "x" : 180.0,
+      "y" : 1540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001001" : {
+      "x" : 860.0,
+      "y" : 1540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001002" : {
+      "x" : 1220.0,
+      "y" : 1440.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001005" : {
+      "x" : 900.0,
+      "y" : 1720.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001006" : {
+      "x" : 900.0,
+      "y" : 1640.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001007" : {
+      "x" : 1260.0,
+      "y" : 1540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001008" : {
+      "x" : 1620.0,
+      "y" : 1540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001009" : {
+      "x" : 1980.0,
+      "y" : 1540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001010" : {
+      "x" : 1260.0,
+      "y" : 1880.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001011" : {
+      "x" : 1300.0,
+      "y" : 1720.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001012" : {
+      "x" : 1300.0,
+      "y" : 1800.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001013" : {
+      "x" : 1300.0,
+      "y" : 1640.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001014" : {
+      "x" : 1660.0,
+      "y" : 1640.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001015" : {
+      "x" : 1660.0,
+      "y" : 1720.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001016" : {
+      "x" : 2020.0,
+      "y" : 1800.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001017" : {
+      "x" : 2020.0,
+      "y" : 1720.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001018" : {
+      "x" : 2020.0,
+      "y" : 1640.0,
+      "w" : 200.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001019" : {
+      "x" : 1300.0,
+      "y" : 1980.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001020" : {
+      "x" : 220.0,
+      "y" : 1640.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001021" : {
+      "x" : 260.0,
+      "y" : 1980.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001022" : {
+      "x" : 260.0,
+      "y" : 1740.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001023" : {
+      "x" : 260.0,
+      "y" : 2060.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001024" : {
+      "x" : 260.0,
+      "y" : 1820.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001025" : {
+      "x" : 260.0,
+      "y" : 1900.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001026" : {
+      "x" : 560.0,
+      "y" : 1640.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001027" : {
+      "x" : 560.0,
+      "y" : 1720.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001031" : {
+      "x" : 1980.0,
+      "y" : 1880.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001032" : {
+      "x" : 560.0,
+      "y" : 1800.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001033" : {
+      "x" : 860.0,
+      "y" : 1800.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/IAO_0000429" : {
+      "x" : 2360.0,
+      "y" : 1340.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000016" : {
+      "x" : 2760.0,
+      "y" : 1180.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000019" : {
+      "x" : 3100.0,
+      "y" : 1180.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000034" : {
+      "x" : 2800.0,
+      "y" : 1280.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000145" : {
+      "x" : 3140.0,
+      "y" : 1280.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001028" : {
+      "x" : 3140.0,
+      "y" : 1360.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001029" : {
+      "x" : 3180.0,
+      "y" : 1540.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "https://ebrahimnorouzi.github.io/pizza-bfo/PIZZABFO_0001030" : {
+      "x" : 3180.0,
+      "y" : 1460.0,
+      "w" : 180.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000038" : {
+      "x" : 100.0,
+      "y" : 2400.0,
+      "w" : 300.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000148" : {
+      "x" : 100.0,
+      "y" : 2480.0,
+      "w" : 300.0,
+      "h" : 60.0
+    },
+    "http://purl.obolibrary.org/obo/BFO_0000203" : {
+      "x" : 140.0,
+      "y" : 2580.0,
+      "w" : 180.0,
+      "h" : 60.0
+    }
+  },
+  "frames" : [ {
+    "id" : "ontoboard-frame-32f59a70",
+    "label" : "organization",
+    "x" : 60.0,
+    "y" : 60.0,
+    "w" : 1860.0,
+    "h" : 960.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "nfdi-organization-identified-located"
+  }, {
+    "id" : "ontoboard-frame-69d23470",
+    "label" : "process",
+    "x" : 1980.0,
+    "y" : 60.0,
+    "w" : 1180.0,
+    "h" : 980.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "nfdi-process-role-realization"
+  }, {
+    "id" : "ontoboard-frame-f96d45f3",
+    "label" : "Process Site And History",
+    "x" : 60.0,
+    "y" : 1100.0,
+    "w" : 2200.0,
+    "h" : 1060.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "bfo-process-site-and-history"
+  }, {
+    "id" : "ontoboard-frame-a8b7d3a0",
+    "label" : "role",
+    "x" : 2320.0,
+    "y" : 1100.0,
+    "w" : 340.0,
+    "h" : 340.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "nfdi-role-borne-by-agent"
+  }, {
+    "id" : "ontoboard-frame-b5f1d29f",
+    "label" : "Specific Dependence And Inherence",
+    "x" : 2720.0,
+    "y" : 1100.0,
+    "w" : 680.0,
+    "h" : 540.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "bfo-specific-dependence-and-inherence"
+  }, {
+    "id" : "ontoboard-frame-cf9561ac",
+    "label" : "temporal",
+    "x" : 60.0,
+    "y" : 2220.0,
+    "w" : 380.0,
+    "h" : 460.0,
+    "fill" : "#EEF3FA",
+    "stroke" : "#4A90D9",
+    "pattern" : "nfdi-temporal-region"
+  } ],
+  "notes" : [ {
+    "id" : "ontoboard-note-pattern-also-e7910390",
+    "text" : "Also part of this pattern, drawn in organization: organization and ≡ agent. Type a name in Find to go there.",
+    "x" : 2020.0,
+    "y" : 100.0,
+    "w" : 480.0,
+    "h" : 60.0,
+    "color" : "#FFF3B0",
+    "fontSize" : 12
+  }, {
+    "id" : "ontoboard-note-pattern-also-3099f641",
+    "text" : "Also part of this pattern, drawn elsewhere: information content entity (organization), ≡ agent (organization), contact point role (process) and agent role (process). Type a name in Find to go there.",
+    "x" : 2360.0,
+    "y" : 1140.0,
+    "w" : 260.0,
+    "h" : 140.0,
+    "color" : "#FFF3B0",
+    "fontSize" : 12
+  }, {
+    "id" : "ontoboard-note-pattern-also-e948e2b8",
+    "text" : "Also part of this pattern, drawn in organization: information content entity. Type a name in Find to go there.",
+    "x" : 100.0,
+    "y" : 2260.0,
+    "w" : 300.0,
+    "h" : 80.0,
+    "color" : "#FFF3B0",
+    "fontSize" : 12
+  } ],
+  "prefixColors" : {
+    "http://purl.obolibrary.org/obo/" : "#B35C00",
+    "https://ebrahimnorouzi.github.io/pizza-bfo/" : "#7B3FA0",
+    "https://nfdi.fiz-karlsruhe.de/ontology/" : "#2B7FD4"
+  },
+  "showsEverything" : true,
+  "hidden" : [ ],
+  "collapsed" : [ ],
+  "arrangedByHand" : false
+}
