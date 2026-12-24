@@ -4,6 +4,6 @@ PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT ?pizza ?baker WHERE {
   ?spicy rdfs:label "spicy pizza"@en .
   ?p a ?spicy ; rdfs:label ?pizza .
-  ?baking obo:RO_0000057 ?p ; obo:BFO_0000055 ?role .
+  ?baking obo:RO_0002234 ?p ; obo:BFO_0000055 ?role .
   ?role obo:RO_0000081 ?b . ?b rdfs:label ?baker .
 }
